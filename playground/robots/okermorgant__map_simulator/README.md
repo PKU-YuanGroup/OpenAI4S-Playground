@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `spawn_robot` | Call the upstream /simulator/spawn service to create a robot or reset an existing robot's pose. The Spawn response is empty, so the receipt confirms only that the service callback returned; it does not prove creation, URDF arrival, motion or a stopped robot. |
 | `publish_twist` | Publish one geometry_msgs/Twist to the upstream /robot1/cmd_vel subscription. The callback copies linear.x, linear.y and angular.z into the robot odometry twist. The receipt proves only that rosbridge accepted the publication; it does not prove motion or a stopped robot. cmd_vel is a topic a physical mobile robot also consumes, so this action is R2 (REVIEW.md item 12). |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [okermorgant/map_simulator](https://github.com/okermorgant/map_simulator) at `537a06464d7f` (MIT); fetch it with `python3 scripts/add_device.py robots/okermorgant__map_simulator` only if you need the native backend.

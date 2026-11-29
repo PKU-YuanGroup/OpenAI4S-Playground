@@ -1,0 +1,36 @@
+{
+  "name": "robots/renforce-dynamics__trackerlab",
+  "package": "robots/renforce-dynamics__trackerlab",
+  "mhs_package": "mhs/MHS/drivers/robots/renforce-dynamics__trackerlab",
+  "title": "TrackerLab Unitree G1 23-DoF motion tracking (Isaac Lab simulation)",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "TrackerLab Unitree G1 23-DoF motion tracking (Isaac Lab simulation), adapted from renforce-dynamics/trackerlab. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/renforce-dynamics__trackerlab/",
+  "upstream": {
+    "repo_url": "https://github.com/renforce-dynamics/trackerlab",
+    "commit": "1e5ccc062b445712a0aa7308cfb99edd7296cc88",
+    "license": "MIT",
+    "path": "playground/robots/renforce-dynamics__trackerlab/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/renforce-dynamics__trackerlab",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/renforce-dynamics__trackerlab --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/renforce-dynamics__trackerlab --backend fake --mcp"
+}

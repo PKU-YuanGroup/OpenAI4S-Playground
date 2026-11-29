@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_occupancy_map`, `read_frontiers`, `read_exploration_region`, `read_odometry`, `read_scan`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [fazildgr8/ros_autonomous_slam](https://github.com/fazildgr8/ros_autonomous_slam) at `997c968cb64f` (MIT); fetch it with `python3 scripts/add_device.py robots/fazildgr8__ros_autonomous_slam` only if you need the native backend.

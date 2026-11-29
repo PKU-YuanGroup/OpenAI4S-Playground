@@ -56,6 +56,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_vertical_angle` | Set the vertical current-angle model mean |
 | `zero_current` | Zero the three current model means through the fixed acknowledged service |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [uuvsimulator/uuv_simulator](https://github.com/uuvsimulator/uuv_simulator) at `bfb40cb15368` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/uuvsimulator__uuv_simulator` only if you need the native backend.

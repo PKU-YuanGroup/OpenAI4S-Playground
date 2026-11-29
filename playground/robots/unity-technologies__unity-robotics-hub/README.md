@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `plan_pick_and_place` | Plan four trajectories. executed is always false. Exclusive. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [unity-technologies/unity-robotics-hub](https://github.com/unity-technologies/unity-robotics-hub) at `b8d1e1d4c76c` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/unity-technologies__unity-robotics-hub` only if you need the native backend.

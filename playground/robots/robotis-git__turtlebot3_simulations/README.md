@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_velocity` | Publish one geometry_msgs/Twist to the upstream /cmd_vel subscription; the fake node consumes only linear.x and angular.z. The receipt confirms only that rosbridge accepted the publication, not motion, arrival or stopping. /cmd_vel is also a physical TurtleBot3 command topic, so this action is R2. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [robotis-git/turtlebot3_simulations](https://github.com/robotis-git/turtlebot3_simulations) at `9be186fb03d8` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/robotis-git__turtlebot3_simulations` only if you need the native backend.

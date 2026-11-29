@@ -59,6 +59,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `read_box_odom` | Read one fresh /box_odom sample published by the object spawner plugin |
 | `read_box_markers` | Read one fresh /gazebo/ground_truth/box_markers sample |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [nus-advanced-robotics-centre/me5413_final_project](https://github.com/nus-advanced-robotics-centre/me5413_final_project) at `9fd6ce2643f7` (MIT); fetch it with `python3 scripts/add_device.py robots/nus-advanced-robotics-centre__me5413_final_project` only if you need the native backend.

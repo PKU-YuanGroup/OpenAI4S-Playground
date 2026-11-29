@@ -1,0 +1,47 @@
+{
+  "name": "robots/mosesandlily__whip-project-targeting",
+  "package": "robots/mosesandlily__whip-project-targeting",
+  "mhs_package": "mhs/MHS/drivers/robots/mosesandlily__whip-project-targeting",
+  "title": "Whip targeting 3D scene (MuJoCo, target 1)",
+  "category": "Simulation",
+  "topic": "robot arm manipulation",
+  "intro": "Whip targeting 3D scene (MuJoCo, target 1), adapted from mosesandlily/whip-project-targeting. It reads `time_ms`, `qpos`, `qvel`, `ctrl` and 4 more; runs `step` and `reset`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/mosesandlily__whip-project-targeting/",
+  "upstream": {
+    "repo_url": "https://github.com/mosesandlily/whip-project-targeting",
+    "commit": "8025f9f156bf3cf591afbedca18eaa03e3846d4a",
+    "license": "BSD-3-Clause",
+    "path": "playground/robots/mosesandlily__whip-project-targeting/upstream"
+  },
+  "family": "mujoco",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.10",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/mosesandlily__whip-project-targeting",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/mosesandlily__whip-project-targeting --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/mosesandlily__whip-project-targeting --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/mosesandlily__whip-project-targeting",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/mosesandlily__whip-project-targeting",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/mosesandlily__whip-project-targeting --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/mosesandlily__whip-project-targeting --backend sim"
+}

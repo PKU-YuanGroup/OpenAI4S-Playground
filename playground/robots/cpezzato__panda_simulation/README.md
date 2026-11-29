@@ -59,6 +59,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_joint6_effort` | Publish one effort command for panda_joint6 on /robot1/panda_joint6_controller/command; the AIC node may overwrite it, and while the world is paused no effort reaches the joint |
 | `set_joint7_effort` | Publish one effort command for panda_joint7 on /robot1/panda_joint7_controller/command; the AIC node may overwrite it, and while the world is paused no effort reaches the joint |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [cpezzato/panda_simulation](https://github.com/cpezzato/panda_simulation) at `58e1675a372b` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/cpezzato__panda_simulation` only if you need the native backend.

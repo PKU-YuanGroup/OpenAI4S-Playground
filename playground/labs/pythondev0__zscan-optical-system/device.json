@@ -1,0 +1,37 @@
+{
+  "name": "labs/pythondev0__zscan-optical-system",
+  "package": "labs/pythondev0__zscan-optical-system",
+  "mhs_package": "mhs/MHS/drivers/labs/pythondev0__zscan-optical-system",
+  "title": "Thorlabs DCC1545M camera (zscan-optical-system)",
+  "category": "Sensors and cameras",
+  "topic": null,
+  "intro": "Thorlabs DCC1545M camera (zscan-optical-system), adapted from pythondev0/zscan-optical-system. It reads `configured_width` and `configured_height`; runs `capture`. `capture`: capture a single image from a named camera with a declared resolution and exposure and return an image artifact reference. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/pythondev0__zscan-optical-system/",
+  "upstream": {
+    "repo_url": "https://github.com/pythondev0/zscan-optical-system",
+    "commit": "114c2838f5c3cc7a5a211ed34b38f0745c386f74",
+    "license": "MIT",
+    "path": "playground/labs/pythondev0__zscan-optical-system/upstream"
+  },
+  "family": "python-object",
+  "role": "driver-pack",
+  "mode": "hardware",
+  "risk": "R0",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/pythondev0__zscan-optical-system",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/pythondev0__zscan-optical-system --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/pythondev0__zscan-optical-system --backend fake --mcp"
+}

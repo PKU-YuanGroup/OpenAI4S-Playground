@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `mix` | Pick up fresh tips, aspirate and dispense the same wells per cycle, discard the tips; no cleanup after a failure |
 | `tracked_volumes` | Tracked liquid volume of declared wells (PyLabRobot volume tracker bookkeeping, not a measurement) |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [oelemento/star-sim](https://github.com/oelemento/star-sim) at `5b5211a4c541` (MIT); fetch it with `python3 scripts/add_device.py labs/oelemento__star-sim` only if you need the native backend.

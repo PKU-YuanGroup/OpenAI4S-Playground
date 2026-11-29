@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `step` | Advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. |
 | `reset` | Reset the simulated world to a scenario start state and return the initial observation. When a seed is supplied the endpoint records it in the receipt; otherwise the endpoint's declared default seed applies. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [chauncygu/safe-multi-agent-robosuite](https://github.com/chauncygu/safe-multi-agent-robosuite) at `df9ade0fa8df` (MIT); fetch it with `python3 scripts/add_device.py robots/chauncygu__safe-multi-agent-robosuite` only if you need the native backend.

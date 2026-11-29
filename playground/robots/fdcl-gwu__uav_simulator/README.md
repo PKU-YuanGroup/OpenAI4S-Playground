@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_flight_mode` | Publish one ModeData flight-mode request on /uav/mode; the receipt confirms transmission only, not mode execution, and the publication does not turn the motors on |
 | `motors_off` | Publish one std_msgs/Bool false on /uav/motors_on, the same publication the e-stop sends; the receipt confirms transmission only, not the sensed confirmation, and repeating it does not turn the motors on |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [fdcl-gwu/uav_simulator](https://github.com/fdcl-gwu/uav_simulator) at `7270fe4e274f` (MIT); fetch it with `python3 scripts/add_device.py robots/fdcl-gwu__uav_simulator` only if you need the native backend.

@@ -1,0 +1,37 @@
+{
+  "name": "labs/levylabpitt__levylab-qcodes",
+  "package": "labs/levylabpitt__levylab-qcodes",
+  "mhs_package": "mhs/MHS/drivers/labs/levylabpitt__levylab-qcodes",
+  "title": "LevyLab Multichannel Lock-in (MCLockin)",
+  "category": "Sensors and cameras",
+  "topic": null,
+  "intro": "LevyLab Multichannel Lock-in (MCLockin), adapted from levylabpitt/levylab-qcodes. It reads `identity`, `status` and `read_fields`. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/levylabpitt__levylab-qcodes/",
+  "upstream": {
+    "repo_url": "https://github.com/levylabpitt/levylab-qcodes",
+    "commit": "d001dc1a34e9ec4ea7f7effdfae0da0450e2c5f3",
+    "license": "NOASSERTION",
+    "path": "playground/labs/levylabpitt__levylab-qcodes/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R0",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/levylabpitt__levylab-qcodes",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/levylabpitt__levylab-qcodes --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/levylabpitt__levylab-qcodes --backend fake --mcp"
+}

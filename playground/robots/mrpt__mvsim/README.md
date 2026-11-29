@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `set_twist` | Hand one twist setpoint (vx, wz) to the vehicle's controller through MVSim's set_controller_twist service; the setpoint persists until another command |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [mrpt/mvsim](https://github.com/mrpt/mvsim) at `cfaf9f28f57f` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/mrpt__mvsim` only if you need the native backend.

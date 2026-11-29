@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_cmd_vel` | Publish one geometry_msgs/Twist velocity setpoint to /cmd_vel for the gz-sim DiffDrive plugin. The receipt confirms only that rosbridge accepted the publication, not motion, arrival or stopping. |
 | `resume_simulation` | The declared re-enable after a safety reset: publish a zero Twist on /cmd_vel, then unpause the world with a WorldControl request (pause false) on /world/turtlebot3_world/control. DiffDrive keeps the last Twist it received and applies it as soon as the world runs; the zero replaces it, but it is an unacknowledged publication, so a stored command can still act for a few world steps. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [linorobot/linorobot2](https://github.com/linorobot/linorobot2) at `f6b0bd0350c4` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/linorobot__linorobot2` only if you need the native backend.

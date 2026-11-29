@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `pause` | Pause clock advancement with the acknowledged fss/clock_control service |
 | `resume` | Resume clock advancement at an operator-selected real-time factor |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [shupx/fastswarmsim](https://github.com/shupx/fastswarmsim) at `56a6380fcd40` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/shupx__fastswarmsim` only if you need the native backend.

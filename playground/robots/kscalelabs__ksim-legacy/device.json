@@ -1,0 +1,47 @@
+{
+  "name": "robots/kscalelabs__ksim-legacy",
+  "package": "robots/kscalelabs__ksim-legacy",
+  "mhs_package": "mhs/MHS/drivers/robots/kscalelabs__ksim-legacy",
+  "title": "K-Scale Stompy humanoid (MJCF model)",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "K-Scale Stompy humanoid (MJCF model), adapted from kscalelabs/ksim-legacy. It reads `time_ms`, `qpos`, `qvel`, `ctrl` and 4 more; runs `step` and `reset`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/kscalelabs__ksim-legacy/",
+  "upstream": {
+    "repo_url": "https://github.com/kscalelabs/ksim-legacy",
+    "commit": "c1b92feabeab90ad1ecd2c7ff8b6beb4b7a30652",
+    "license": "MIT",
+    "path": "playground/robots/kscalelabs__ksim-legacy/upstream"
+  },
+  "family": "mujoco",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.11",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/kscalelabs__ksim-legacy",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/kscalelabs__ksim-legacy --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/kscalelabs__ksim-legacy --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/kscalelabs__ksim-legacy",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/kscalelabs__ksim-legacy",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/kscalelabs__ksim-legacy --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/kscalelabs__ksim-legacy --backend sim"
+}

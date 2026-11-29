@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `delete_model` | Call the acknowledged gazebo_msgs/DeleteModel service to remove one model from the running Gazebo world; the output is the service's own success and status text |
 | `publish_model_state` | Publish one gazebo_msgs/ModelState on /gazebo/set_model_state with the same fields the move tool publishes; the receipt confirms rosbridge transmission only, not that Gazebo moved the model or reached the pose |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [ipa320/cob_simulation](https://github.com/ipa320/cob_simulation) at `907144342c03` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/ipa320__cob_simulation` only if you need the native backend.

@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `command_joint_positions` | Publish seven arm joint positions to the custom joint-position controller; the topic has no acknowledgement, so the output reports publication only |
 | `stop_robot` | Call /robot_control_stop: its callback calls move_group_arm->stop() for the panda_arm MoveIt group and returns true unconditionally; not a stop of the joint-position command and not a safe state |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [erdalpekel/panda_simulation](https://github.com/erdalpekel/panda_simulation) at `70b6a9d7a426` (MIT); fetch it with `python3 scripts/add_device.py robots/erdalpekel__panda_simulation` only if you need the native backend.

@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `plan_pick_and_place` | Plan (never execute) the five UR3 pick-and-place trajectories; executed is false. A command: it changes the node's shared planner, so never call while Unity plans; a zero quaternion is refused. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [unity-technologies/robotics-object-pose-estimation](https://github.com/unity-technologies/robotics-object-pose-estimation) at `45156479bee5` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/unity-technologies__robotics-object-pose-estimation` only if you need the native backend.

@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `stop_motion` | Stop all motion on the resource with a declared deceleration profile and report the stopping position. This capability is always cancellable=false and is exempt from rate limiting. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [avisengine/avis-engine-python-api](https://github.com/avisengine/avis-engine-python-api) at `32b9a9e063a5` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/avisengine__avis-engine-python-api` only if you need the native backend.

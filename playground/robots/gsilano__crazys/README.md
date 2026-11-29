@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_attitude_thrust` | Publish a roll/pitch/yaw-rate/thrust setpoint on the Crazyflie command topic; publication is fire-and-forget and does not confirm flight or stopping |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [gsilano/crazys](https://github.com/gsilano/crazys) at `c7ee25a7c6f8` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/gsilano__crazys` only if you need the native backend.

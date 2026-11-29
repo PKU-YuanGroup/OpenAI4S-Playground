@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `move_arms` | Command one or more actuated joints to target positions in joint space, optionally over a declared duration, and report whether the target was reached within tolerance. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [caelan/ltamp](https://github.com/caelan/ltamp) at `7e0a28dca115` (GPL-3.0); fetch it with `python3 scripts/add_device.py robots/caelan__ltamp` only if you need the native backend.

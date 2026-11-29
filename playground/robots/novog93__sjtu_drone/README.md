@@ -59,6 +59,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_velocity_mode` | Publish one std_msgs/Bool on /simple_drone/dronevel_mode. The callback stores the flag and publishes the resulting cmd_mode String; the receipt proves the publication only. |
 | `reset_world` | Call the /reset_world std_srvs/Empty service (gazebo_ros) that the clone's reset_sim.sh uses. It resets the simulated world, but the plugin keeps its flight state and stored cmd_vel, so a flying drone keeps flying; it is not a stop. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [novog93/sjtu_drone](https://github.com/novog93/sjtu_drone) at `3f8627ebddf3` (GPL-3.0); fetch it with `python3 scripts/add_device.py robots/novog93__sjtu_drone` only if you need the native backend.

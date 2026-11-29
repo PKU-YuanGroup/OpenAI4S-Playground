@@ -1,0 +1,36 @@
+{
+  "name": "labs/aimoda__rigol-dho824-mcp",
+  "package": "labs/aimoda__rigol-dho824-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/aimoda__rigol-dho824-mcp",
+  "title": "RIGOL DHO824 oscilloscope",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "RIGOL DHO824 oscilloscope, adapted from aimoda/rigol-dho824-mcp. It reads `identity`, `dvm_voltage`, `channel1_offset` and `timebase_offset`; sets `acquisition_status`, `dvm_enabled`, `dvm_mode`, `channel1_display` and 6 more; runs `single` and `read_error`. `single`: arm one acquisition (:SING); the action reports the command it sent. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/aimoda__rigol-dho824-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/aimoda/rigol-dho824-mcp",
+    "commit": "2b177ae161463c911dce3608ab37e8cadcefc4f6",
+    "license": "MIT",
+    "path": "playground/labs/aimoda__rigol-dho824-mcp/upstream"
+  },
+  "family": "scpi",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/aimoda__rigol-dho824-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/aimoda__rigol-dho824-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/aimoda__rigol-dho824-mcp --backend fake --mcp"
+}

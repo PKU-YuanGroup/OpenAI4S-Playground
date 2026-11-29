@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_gripper_width` | Send a per-finger width and max effort through the wrapper gripper service; wait is false, so accepted means the goal was sent, not that the fingers reached it |
 | `lock_joints` | Freeze all Panda arm and finger joints at their present position through the world plugin's joint-limit update; the acknowledgement is not a velocity measurement, and no unlock is declared |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [rickstaa/panda-gazebo](https://github.com/rickstaa/panda-gazebo) at `113df8afa8de` (MIT); fetch it with `python3 scripts/add_device.py robots/rickstaa__panda-gazebo` only if you need the native backend.

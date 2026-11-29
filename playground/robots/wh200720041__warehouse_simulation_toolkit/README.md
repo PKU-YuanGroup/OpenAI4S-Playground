@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_cmd_vel` | Publish one geometry_msgs/Twist velocity setpoint on /cmd_vel for the Gazebo differential-drive subscription. The receipt is transmission evidence only, not motion, arrival or stopping. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [wh200720041/warehouse_simulation_toolkit](https://github.com/wh200720041/warehouse_simulation_toolkit) at `18df8ce6dde6` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/wh200720041__warehouse_simulation_toolkit` only if you need the native backend.

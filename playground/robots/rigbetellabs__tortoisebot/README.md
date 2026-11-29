@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_velocity` | Publish one geometry_msgs/Twist velocity command on /cmd_vel; the publication is transmission only and returns no motion or stop confirmation |
 | `resume_simulation` | The declared re-enable after a safety reset: publish a zero Twist on /cmd_vel, then unpause the world with a WorldControl request (pause false) on /world/default/control. DiffDrive keeps the last Twist it received and applies it as soon as the world runs; the zero replaces it, but it is an unacknowledged publication, so a stored command can still act for a few world steps. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [rigbetellabs/tortoisebot](https://github.com/rigbetellabs/tortoisebot) at `eae9f74a1721` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/rigbetellabs__tortoisebot` only if you need the native backend.

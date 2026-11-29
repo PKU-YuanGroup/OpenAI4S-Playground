@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_teleop_velocity` | Publish one speed and steering-angle command on the teleop multiplexer input. The multiplexer caches it and repeats it at its timer rate only while the teleop source is selected. The receipt confirms transmission to rosbridge, not motion, arrival or stopping. |
 | `stop_velocity_source` | Set the multiplexer velocity source to OFF, making its timer publish zero speed and steering commands. Input-free, acknowledged service call; no input is accepted during the latch. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [harunteper/auna](https://github.com/harunteper/auna) at `1d8bb13d574d` (MIT); fetch it with `python3 scripts/add_device.py robots/harunteper__auna` only if you need the native backend.

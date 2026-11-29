@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `step_simulation` | Request one Webots robot/time_step advance through the gym_env step service |
 | `reset_simulation` | Reset the Webots simulation through the gym_env reset service |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [alexanderkeijzer/ros-gym-env-webots](https://github.com/alexanderkeijzer/ros-gym-env-webots) at `6cc613bdee4b` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/alexanderkeijzer__ros-gym-env-webots` only if you need the native backend.

@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `pause` | Pause the simulation clock with /sss_clock_control; /clock holds after at most the regulator's pending 0.01 s step until a client resumes it |
 | `resume` | Resume clock advancement at an operator-selected speed ratio |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [shupx/swarm_sync_sim](https://github.com/shupx/swarm_sync_sim) at `4837b511c3d2` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/shupx__swarm_sync_sim` only if you need the native backend.

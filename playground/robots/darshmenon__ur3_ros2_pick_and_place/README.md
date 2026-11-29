@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `reset` | Reset the simulated world to a scenario start state and return the initial observation. When a seed is supplied the endpoint records it in the receipt; otherwise the endpoint's declared default seed applies. |
 | `seed` | Set the seed used by the simulated world's random number generators for subsequent steps, without resetting the world. The accepted seed is echoed in the receipt. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [darshmenon/ur3_ros2_pick_and_place](https://github.com/darshmenon/ur3_ros2_pick_and_place) at `e58ea6178d8d` (MIT); fetch it with `python3 scripts/add_device.py robots/darshmenon__ur3_ros2_pick_and_place` only if you need the native backend.

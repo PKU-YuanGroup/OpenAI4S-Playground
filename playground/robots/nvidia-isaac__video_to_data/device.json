@@ -1,0 +1,47 @@
+{
+  "name": "robots/nvidia-isaac__video_to_data",
+  "package": "robots/nvidia-isaac__video_to_data",
+  "mhs_package": "mhs/MHS/drivers/robots/nvidia-isaac__video_to_data",
+  "title": "Video to Data G1 29dof MuJoCo scene",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "Video to Data G1 29dof MuJoCo scene, adapted from nvidia-isaac/video_to_data. It reads `time_ms`, `qpos`, `qvel`, `ctrl` and 4 more; runs `step` and `reset`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/nvidia-isaac__video_to_data/",
+  "upstream": {
+    "repo_url": "https://github.com/nvidia-isaac/video_to_data",
+    "commit": "193382a184308f6800331f3db829f76dc4294cfe",
+    "license": "CC-BY-4.0 AND Apache-2.0",
+    "path": "playground/robots/nvidia-isaac__video_to_data/upstream"
+  },
+  "family": "mujoco",
+  "role": "twin-candidate",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.10",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/nvidia-isaac__video_to_data",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/nvidia-isaac__video_to_data --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/nvidia-isaac__video_to_data --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/nvidia-isaac__video_to_data",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/nvidia-isaac__video_to_data",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/nvidia-isaac__video_to_data --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/nvidia-isaac__video_to_data --backend sim"
+}

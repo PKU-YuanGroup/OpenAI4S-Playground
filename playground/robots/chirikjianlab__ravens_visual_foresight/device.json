@@ -1,0 +1,36 @@
+{
+  "name": "robots/chirikjianlab__ravens_visual_foresight",
+  "package": "robots/chirikjianlab__ravens_visual_foresight",
+  "mhs_package": "mhs/MHS/drivers/robots/chirikjianlab__ravens_visual_foresight",
+  "title": "Ravens Visual Foresight (PyBullet rearrangement benchmark)",
+  "category": "Simulation",
+  "topic": "robot arm manipulation",
+  "intro": "Ravens Visual Foresight (PyBullet rearrangement benchmark), adapted from chirikjianlab/ravens_visual_foresight. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/chirikjianlab__ravens_visual_foresight/",
+  "upstream": {
+    "repo_url": "https://github.com/chirikjianlab/ravens_visual_foresight",
+    "commit": "9d3c95555d420c086f465dc11bcb2758cf05247a",
+    "license": "Apache-2.0",
+    "path": "playground/robots/chirikjianlab__ravens_visual_foresight/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/chirikjianlab__ravens_visual_foresight",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/chirikjianlab__ravens_visual_foresight --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/chirikjianlab__ravens_visual_foresight --backend fake --mcp"
+}

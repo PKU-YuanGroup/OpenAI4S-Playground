@@ -1,0 +1,36 @@
+{
+  "name": "robots/agibottech__agibot_x1_train",
+  "package": "robots/agibottech__agibot_x1_train",
+  "mhs_package": "mhs/MHS/drivers/robots/agibottech__agibot_x1_train",
+  "title": "AgiBot X1 DH stand training environment (X1DHStandEnv)",
+  "category": "Simulation",
+  "topic": "humanoid robots",
+  "intro": "AgiBot X1 DH stand training environment (X1DHStandEnv), adapted from agibottech/agibot_x1_train. It reads `observation`, `tick`, `episode`, `reward` and 2 more; runs `step` and `reset_world`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/agibottech__agibot_x1_train/",
+  "upstream": {
+    "repo_url": "https://github.com/agibottech/agibot_x1_train",
+    "commit": "e6651b9ab843fd1b1be70c087bfb7e8b28e44ccd",
+    "license": "BSD-3-Clause",
+    "path": "playground/robots/agibottech__agibot_x1_train/upstream"
+  },
+  "family": "python-object",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/agibottech__agibot_x1_train",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/agibottech__agibot_x1_train --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/agibottech__agibot_x1_train --backend fake --mcp"
+}

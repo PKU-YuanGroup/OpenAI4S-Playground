@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `grasp_gripper` | Send one franka_gripper/GraspAction goal; the pinned handler performs the same position move as MoveAction and ignores force and epsilon |
 | `stop_gripper` | Fixed, input-free franka_gripper/StopAction request; the upstream handler buffers a hold of the measured opening at zero speed and acknowledges success before the controller applies it |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [justagist/panda_simulator](https://github.com/justagist/panda_simulator) at `6cec91dcc739` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/justagist__panda_simulator` only if you need the native backend.

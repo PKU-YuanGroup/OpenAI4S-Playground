@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_cmd_vel` | Publish one geometry_msgs/Twist velocity setpoint on /cmd_vel. The WPRPlugin callback stores the components, also while the world is paused; the receipt is transmission evidence and the values sent, not motion or stopping. |
 | `resume_simulation` | The declared re-enable after a safety reset: publish a zero Twist on /cmd_vel, then unpause the Gazebo world with /gazebo/unpause_physics. WPRPlugin keeps the last cmd_vel it stored and applies it as soon as the world runs; the zero replaces it, but it is an unacknowledged publication, so a stored command can still act for a few world steps. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [6-robot/wpr_simulation](https://github.com/6-robot/wpr_simulation) at `9c2861944205` (GPL-3.0); fetch it with `python3 scripts/add_device.py robots/6-robot__wpr_simulation` only if you need the native backend.

@@ -1,0 +1,37 @@
+{
+  "name": "labs/shafinulh__rax-labscript",
+  "package": "labs/shafinulh__rax-labscript",
+  "mhs_package": "mhs/MHS/drivers/labs/shafinulh__rax-labscript",
+  "title": "Nuvu EMCCD camera (rax-labscript NuvuCamUtils)",
+  "category": "Sensors and cameras",
+  "topic": null,
+  "intro": "Nuvu EMCCD camera (rax-labscript NuvuCamUtils), adapted from shafinulh/rax-labscript. It reads `acquiring`, `detector_temperature` and `target_detector_temperature`; sets `exposure_time`, `readout_mode`, `trigger_mode`, `shutter_mode` and 1 more; runs `capture` and `stop_acquisition`. `capture`: capture a single image from a named camera with a declared resolution and exposure and return an image artifact reference. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/shafinulh__rax-labscript/",
+  "upstream": {
+    "repo_url": "https://github.com/shafinulh/rax-labscript",
+    "commit": "c31964385d2e50f8a51b0a130cdb857bbf66779a",
+    "license": "MIT",
+    "path": "playground/labs/shafinulh__rax-labscript/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R2",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/shafinulh__rax-labscript",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/shafinulh__rax-labscript --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/shafinulh__rax-labscript --backend fake --mcp"
+}

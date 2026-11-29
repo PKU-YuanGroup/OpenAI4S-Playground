@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_sim_clock`, `read_uav_poses`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [ctu-mrs/mrs_uav_flightforge_simulator](https://github.com/ctu-mrs/mrs_uav_flightforge_simulator) at `e4715a8c75aa` (GPL-2.0); fetch it with `python3 scripts/add_device.py robots/ctu-mrs__mrs_uav_flightforge_simulator` only if you need the native backend.

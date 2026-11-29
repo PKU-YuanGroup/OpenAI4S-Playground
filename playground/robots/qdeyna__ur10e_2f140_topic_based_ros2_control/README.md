@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `follow_arm_trajectory` | Send FollowJointTrajectory points on the fake-hardware scaled controller; return the controller error_code and error_string |
 | `activate_trajectory_controller` | The declared re-enable after a safety reset: switch scaled_joint_trajectory_controller on again through /controller_manager/switch_controller (STRICT), so the trajectory the e-stop dropped is not resumed. On activation the controller holds the state it starts from. With this deployment's position-only command interface and position and velocity state interfaces, that is the measured position. Reset itself does not activate the controller |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [qdeyna/ur10e_2f140_topic_based_ros2_control](https://github.com/qdeyna/ur10e_2f140_topic_based_ros2_control) at `7db5397edae2` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/qdeyna__ur10e_2f140_topic_based_ros2_control` only if you need the native backend.

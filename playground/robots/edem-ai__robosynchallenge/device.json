@@ -1,0 +1,36 @@
+{
+  "name": "robots/edem-ai__robosynchallenge",
+  "package": "robots/edem-ai__robosynchallenge",
+  "mhs_package": "mhs/MHS/drivers/robots/edem-ai__robosynchallenge",
+  "title": "RoboSynChallenge ClickBell (EmbodiChain)",
+  "category": "Simulation",
+  "topic": "robot arm manipulation",
+  "intro": "RoboSynChallenge ClickBell (EmbodiChain), adapted from edem-ai/robosynchallenge. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/edem-ai__robosynchallenge/",
+  "upstream": {
+    "repo_url": "https://github.com/edem-ai/robosynchallenge",
+    "commit": "8818c82df5fa2522809b8105e7018950dcc9a9a8",
+    "license": "Apache-2.0",
+    "path": "playground/robots/edem-ai__robosynchallenge/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/edem-ai__robosynchallenge",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/edem-ai__robosynchallenge --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/edem-ai__robosynchallenge --backend fake --mcp"
+}

@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `submit_order` | Publish one std_msgs/String order on /warehouse/order/add. The receipt reports the string handed to rosbridge and is transmission evidence only: the upstream callback has no acknowledgement, and this action does not report queueing, robot motion, arrival or stopping. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [rodriguesrenato/warehouse_robot_simulation](https://github.com/rodriguesrenato/warehouse_robot_simulation) at `c8fe89a8501b` (MIT); fetch it with `python3 scripts/add_device.py robots/rodriguesrenato__warehouse_robot_simulation` only if you need the native backend.

@@ -25,6 +25,12 @@
     "backend": "fake",
     "status": "contract_checked"
   },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
   "install_openai4s": "openai4s lab add labs/sanket7941__pyinstrument",
   "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/sanket7941__pyinstrument --backend fake --port 7400",
   "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/sanket7941__pyinstrument --backend fake --mcp"

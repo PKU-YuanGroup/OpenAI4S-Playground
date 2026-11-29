@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `move_robot` | Send one MoveRobot velocity/duration goal to the ROS 2 /move_robot action server. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [will0103/ros2-mobile-manipulator](https://github.com/will0103/ros2-mobile-manipulator) at `6f49e8f3b306` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/will0103__ros2-mobile-manipulator` only if you need the native backend.

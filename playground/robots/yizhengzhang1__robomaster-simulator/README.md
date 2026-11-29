@@ -57,6 +57,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `command_turret` | Publish one turret angle in radians on /jackal0/turret_position; the publication carries no execution acknowledgement |
 | `command_base_velocity` | Publish one body twist on /jackal0/cmd_vel; the mecanum controller applies its own velocity and acceleration limits and has no execution acknowledgement |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [yizhengzhang1/robomaster-simulator](https://github.com/yizhengzhang1/robomaster-simulator) at `ff085e4109a9` (LGPL-3.0); fetch it with `python3 scripts/add_device.py robots/yizhengzhang1__robomaster-simulator` only if you need the native backend.

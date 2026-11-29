@@ -1,0 +1,36 @@
+{
+  "name": "robots/sharpa-robotics__sharpa-rl-lab",
+  "package": "robots/sharpa-robotics__sharpa-rl-lab",
+  "mhs_package": "mhs/MHS/drivers/robots/sharpa-robotics__sharpa-rl-lab",
+  "title": "SharpaWave in-hand rotation (Isaac Lab)",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "SharpaWave in-hand rotation (Isaac Lab), adapted from sharpa-robotics/sharpa-rl-lab. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/sharpa-robotics__sharpa-rl-lab/",
+  "upstream": {
+    "repo_url": "https://github.com/sharpa-robotics/sharpa-rl-lab",
+    "commit": "95ccda3d948801bb5da4cb7ffea766e03067a63b",
+    "license": "Apache-2.0",
+    "path": "playground/robots/sharpa-robotics__sharpa-rl-lab/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/sharpa-robotics__sharpa-rl-lab",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/sharpa-robotics__sharpa-rl-lab --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/sharpa-robotics__sharpa-rl-lab --backend fake --mcp"
+}

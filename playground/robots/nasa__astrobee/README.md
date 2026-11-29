@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `move` | Move through world-frame poses; return the Motion action's application result |
 | `stop` | Command the GNC controller's STOP and confirm only after the native Control action reports SUCCESS |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [nasa/astrobee](https://github.com/nasa/astrobee) at `bf43a42d5f89` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/nasa__astrobee` only if you need the native backend.

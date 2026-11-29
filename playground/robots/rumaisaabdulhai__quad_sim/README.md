@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_ground_truth_pose`, `read_goal_status`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [rumaisaabdulhai/quad_sim](https://github.com/rumaisaabdulhai/quad_sim) at `01d02f6e2fad` (MIT); fetch it with `python3 scripts/add_device.py robots/rumaisaabdulhai__quad_sim` only if you need the native backend.

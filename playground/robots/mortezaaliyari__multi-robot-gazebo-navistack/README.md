@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_tb31_cmd_vel` | Publish one geometry_msgs/Twist velocity setpoint to the tb3_1 Gazebo cmd_vel topic; the receipt confirms only that rosbridge accepted the publication, not motion, arrival or stopping |
 | `resume_simulation` | The declared re-enable after a safety reset: publish a zero Twist on /tb3_0/cmd_vel and /tb3_1/cmd_vel, then unpause the Gazebo world with /gazebo/unpause_physics. Each differential-drive plugin keeps the last cmd_vel it stored and applies it as soon as the world runs; the zeros replace them, but they are unacknowledged publications, so a stored command can still act for a few world steps, and a running move_base publishes new ones. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [mortezaaliyari/multi-robot-gazebo-navistack](https://github.com/mortezaaliyari/multi-robot-gazebo-navistack) at `afcc20c73158` (MIT); fetch it with `python3 scripts/add_device.py robots/mortezaaliyari__multi-robot-gazebo-navistack` only if you need the native backend.

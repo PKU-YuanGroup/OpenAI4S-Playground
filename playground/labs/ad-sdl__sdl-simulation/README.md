@@ -56,6 +56,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `left_gripper_position` | Publish one Float64 position to the left gripper controller; the receipt reports the value sent |
 | `right_gripper_position` | Publish one Float64 position to the right gripper controller; the receipt reports the value sent |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [ad-sdl/sdl-simulation](https://github.com/ad-sdl/sdl-simulation) at `7ae7b7ac5581` (NOASSERTION); fetch it with `python3 scripts/add_device.py labs/ad-sdl__sdl-simulation` only if you need the native backend.

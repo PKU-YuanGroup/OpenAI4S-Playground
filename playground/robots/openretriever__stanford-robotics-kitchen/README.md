@@ -54,9 +54,49 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `step` | Advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. |
 | `reset` | Reset the simulated world to a scenario start state and return the initial observation. When a seed is supplied the endpoint records it in the receipt; otherwise the endpoint's declared default seed applies. |
 
+## Run it on the real simulator
+
+The package's gate also passed on its real upstream simulator (record of 2026-11-28: linux/arm64, Python 3.11). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+
+```bash
+git submodule update --init mhs
+python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/openretriever__stanford-robotics-kitchen        # the upstream at its pinned commit
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/openretriever__stanford-robotics-kitchen
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/openretriever__stanford-robotics-kitchen --stdio   # or --mcp
+```
+
+In the OpenAI4S Lab, after the build:
+
+```bash
+openai4s lab add robots/openretriever__stanford-robotics-kitchen --backend sim
+```
+
+In any MCP host:
+
+```json
+{
+  "mcpServers": {
+    "stanford-robotics-kitchen-sim": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "mhs",
+        "sim",
+        "serve",
+        "robots/openretriever__stanford-robotics-kitchen",
+        "--mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/OpenMHS/MHS/sdk/src"
+      }
+    }
+  }
+}
+```
+
 ## Source and status
 
 - Upstream: [openretriever/stanford-robotics-kitchen](https://github.com/openretriever/stanford-robotics-kitchen) at `546fd4b108f0` (LicenseRef-proprietary); fetch it with `python3 scripts/add_device.py robots/openretriever__stanford-robotics-kitchen` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/openretriever__stanford-robotics-kitchen`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/openretriever__stanford-robotics-kitchen) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/openretriever__stanford-robotics-kitchen/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/openretriever__stanford-robotics-kitchen/
-- Validation: contract checked on the fake backend. That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.11, 2026-11-28). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.

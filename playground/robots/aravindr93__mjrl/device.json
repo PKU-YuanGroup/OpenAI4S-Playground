@@ -1,0 +1,47 @@
+{
+  "name": "robots/aravindr93__mjrl",
+  "package": "robots/aravindr93__mjrl",
+  "mhs_package": "mhs/MHS/drivers/robots/aravindr93__mjrl",
+  "title": "MJRL swimmer (MuJoCo model)",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "MJRL swimmer (MuJoCo model), adapted from aravindr93/mjrl. It reads `time_ms`, `qpos`, `qvel`, `ctrl` and 4 more; runs `step` and `reset`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/aravindr93__mjrl/",
+  "upstream": {
+    "repo_url": "https://github.com/aravindr93/mjrl",
+    "commit": "3871d93763d3b49c4741e6daeaebbc605fe140dc",
+    "license": "Apache-2.0",
+    "path": "playground/robots/aravindr93__mjrl/upstream"
+  },
+  "family": "mujoco",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.10",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/aravindr93__mjrl",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/aravindr93__mjrl --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/aravindr93__mjrl --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/aravindr93__mjrl",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/aravindr93__mjrl",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/aravindr93__mjrl --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/aravindr93__mjrl --backend sim"
+}

@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `object_info` | Request one object's pose from the Gazebo object-info service |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [jerry-liubb/gazebo_grasp](https://github.com/jerry-liubb/gazebo_grasp) at `0bd506d52c7e` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/jerry-liubb__gazebo_grasp` only if you need the native backend.

@@ -1,0 +1,37 @@
+{
+  "name": "labs/netlist-studio__scope-mcp",
+  "package": "labs/netlist-studio__scope-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/netlist-studio__scope-mcp",
+  "title": "Keysight/Agilent MSOX2024A oscilloscope (scope-mcp.Scope)",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "Keysight/Agilent MSOX2024A oscilloscope (scope-mcp.Scope), adapted from netlist-studio/scope-mcp. It reads `identity`, `operation_condition`, `timebase_mode`, `trigger_mode` and 1 more; sets `channel1_scale_v_per_div`, `channel1_offset_v`, `channel1_coupling`, `channel1_enabled` and 6 more; runs `measure`, `run`, `single` and `stop_acquisition`. `measure`: run one scalar automatic measurement on one analog channel. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/netlist-studio__scope-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/netlist-studio/scope-mcp",
+    "commit": "877a4f6324a581f3b7d4c8de57d719b258d9d9f0",
+    "license": "MIT",
+    "path": "playground/labs/netlist-studio__scope-mcp/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/netlist-studio__scope-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/netlist-studio__scope-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/netlist-studio__scope-mcp --backend fake --mcp"
+}

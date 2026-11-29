@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_fin_oscillation` | Publish one Flippers message with the four fin oscillation commands on /hw/flippers_cmd. The receipt confirms only that rosbridge accepted the publication, not that moveFins applied it or that the AUV moved or stopped. |
 | `publish_reset` | Publish one std_msgs/Bool data=true reset request on /ucat/reset. This is an unacknowledged publication: AUVMotion's reset callback and moveFins' reset_joints may be triggered, but the driver receives no completion, and the fin timer is not stopped. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [centre-for-biorobotics/eeuvsim_gazebo](https://github.com/centre-for-biorobotics/eeuvsim_gazebo) at `7276ed34215c` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/centre-for-biorobotics__eeuvsim_gazebo` only if you need the native backend.
