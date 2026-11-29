@@ -1,0 +1,37 @@
+{
+  "name": "labs/ilovebacteria__test-instrument-automation-open-version",
+  "package": "labs/ilovebacteria__test-instrument-automation-open-version",
+  "mhs_package": "mhs/MHS/drivers/labs/ilovebacteria__test-instrument-automation-open-version",
+  "title": "GW Instek AFG-2225 arbitrary function generator",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "GW Instek AFG-2225 arbitrary function generator, adapted from ilovebacteria/test-instrument-automation-open-version. It reads `ch1_offset_v`, `ch2_offset_v` and `last_error`; sets `ch1_shape`, `ch1_freq`, `ch1_vpp`, `ch1_phase` and 12 more; runs `set_offset` and `sync_phase`. `set_offset`: set the DC offset of one channel. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/ilovebacteria__test-instrument-automation-open-version/",
+  "upstream": {
+    "repo_url": "https://github.com/ilovebacteria/test-instrument-automation-open-version",
+    "commit": "59499fa8b568d977aa5e2d5f1144725ee7f3cb0f",
+    "license": "NOASSERTION",
+    "path": "playground/labs/ilovebacteria__test-instrument-automation-open-version/upstream"
+  },
+  "family": "python-object",
+  "role": "driver-pack",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/ilovebacteria__test-instrument-automation-open-version",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/ilovebacteria__test-instrument-automation-open-version --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/ilovebacteria__test-instrument-automation-open-version --backend fake --mcp"
+}

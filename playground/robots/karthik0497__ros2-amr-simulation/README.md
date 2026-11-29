@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_cmd_vel` | Publish one geometry_msgs/Twist velocity setpoint to /cmd_vel for the gz-sim DiffDrive plugin. The receipt confirms only that rosbridge accepted the publication, not motion, arrival or stopping. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [karthik0497/ros2-amr-simulation](https://github.com/karthik0497/ros2-amr-simulation) at `202aad5cac88` (MIT); fetch it with `python3 scripts/add_device.py robots/karthik0497__ros2-amr-simulation` only if you need the native backend.

@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_current` | Set the ocean-current velocity and direction means |
 | `zero_current` | Set the global constant-current model means to zero with the acknowledged service; stratified, tidal and per-vehicle transient currents are unchanged |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [field-robotics-lab/dave](https://github.com/field-robotics-lab/dave) at `e54ea16bdaf7` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/field-robotics-lab__dave` only if you need the native backend.

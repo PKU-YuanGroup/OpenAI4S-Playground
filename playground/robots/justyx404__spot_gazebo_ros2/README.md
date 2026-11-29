@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_velocity` | Publish one geometry_msgs/Twist on /cmd_vel; the receipt reports transmission and the three components handed to rosbridge, not motion, arrival or a stop |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [justyx404/spot_gazebo_ros2](https://github.com/justyx404/spot_gazebo_ros2) at `23166d6efd67` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/justyx404__spot_gazebo_ros2` only if you need the native backend.

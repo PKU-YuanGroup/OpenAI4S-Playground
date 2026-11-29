@@ -62,6 +62,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `send_right_calf_command` | Publish one unitree_legged_msgs/MotorCmd for the simulated right_calf joint. The receipt proves only that rosbridge accepted the publication; it does not prove that the controller applied it, that the joint moved, or that the robot is stable. |
 | `send_right_toe_command` | Publish one unitree_legged_msgs/MotorCmd for the simulated right_toe joint. The receipt proves only that rosbridge accepted the publication; it does not prove that the controller applied it, that the joint moved, or that the robot is stable. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [drcl-usc/hector_simulation](https://github.com/drcl-usc/hector_simulation) at `edfdc7b1a985` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/drcl-usc__hector_simulation` only if you need the native backend.

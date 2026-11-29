@@ -1,0 +1,37 @@
+{
+  "name": "labs/antercreeper__keyscope-mcp",
+  "package": "labs/antercreeper__keyscope-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/antercreeper__keyscope-mcp",
+  "title": "Keysight InfiniiVision oscilloscope (keyscope-mcp.Oscilloscope)",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "Keysight InfiniiVision oscilloscope (keyscope-mcp.Oscilloscope), adapted from antercreeper/keyscope-mcp. It reads `identity`, `trigger_source`, `trigger_slope` and `acquire_count`; sets `channel1_display`, `channel1_coupling`, `channel1_scale_v_per_div`, `channel1_offset_v` and 5 more; runs `measure`, `run`, `single`, `autoscale` and 2 more. `measure`: read one scalar automatic measurement from one channel. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/antercreeper__keyscope-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/antercreeper/keyscope-mcp",
+    "commit": "344dc93cf9f151672d0b07dc4b29f780ae38bd08",
+    "license": "MIT",
+    "path": "playground/labs/antercreeper__keyscope-mcp/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/antercreeper__keyscope-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/antercreeper__keyscope-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/antercreeper__keyscope-mcp --backend fake --mcp"
+}

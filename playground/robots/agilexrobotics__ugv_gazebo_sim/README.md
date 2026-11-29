@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_cmd_vel` | Publish geometry_msgs/Twist linear.x and angular.z on /cmd_vel. TwistCmdCallback converts them to four Float64 wheel commands and stores no Twist. The receipt is transmission evidence and the values sent, not a measured velocity and not a cleared controller. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [agilexrobotics/ugv_gazebo_sim](https://github.com/agilexrobotics/ugv_gazebo_sim) at `27633a956c84` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/agilexrobotics__ugv_gazebo_sim` only if you need the native backend.

@@ -57,6 +57,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `hand_move` | Drive the fingers to a width and wait until they settle |
 | `hand_stop` | Stop the hand by driving the fingers fully open, the simulator's safe state |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [barisyazici/libfranka-sim](https://github.com/barisyazici/libfranka-sim) at `d893e17dc77a` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/barisyazici__libfranka-sim` only if you need the native backend.

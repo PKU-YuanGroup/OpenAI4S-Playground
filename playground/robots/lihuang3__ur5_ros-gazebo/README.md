@@ -70,6 +70,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `vacuum_gripper_7_off` | Release vacuum channel 7 through the /ur5/vacuum_gripper7/off std_srvs/Empty service; a held object may drop, the arm is not stopped, and this is not a safe state |
 | `vacuum_gripper_8_off` | Release vacuum channel 8 through the /ur5/vacuum_gripper8/off std_srvs/Empty service; a held object may drop, the arm is not stopped, and this is not a safe state |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [lihuang3/ur5_ros-gazebo](https://github.com/lihuang3/ur5_ros-gazebo) at `2f7b9b056bb4` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/lihuang3__ur5_ros-gazebo` only if you need the native backend.

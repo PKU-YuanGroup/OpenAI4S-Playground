@@ -1,0 +1,37 @@
+{
+  "name": "robots/unitreerobotics__unitree_rl_gym",
+  "package": "robots/unitreerobotics__unitree_rl_gym",
+  "mhs_package": "mhs/MHS/drivers/robots/unitreerobotics__unitree_rl_gym",
+  "title": "Unitree RL Gym Go2 training world",
+  "category": "Simulation",
+  "topic": "legged robots",
+  "intro": "Unitree RL Gym Go2 training world, adapted from unitreerobotics/unitree_rl_gym. It reads `tick`, `episode`, `scenario`, `num_envs` and 3 more; runs `advance` and `reset_world`. `advance`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/unitreerobotics__unitree_rl_gym/",
+  "upstream": {
+    "repo_url": "https://github.com/unitreerobotics/unitree_rl_gym",
+    "commit": "276801e46c5d433564f24658bac64f254b7d2d4b",
+    "license": "BSD-3-Clause",
+    "path": "playground/robots/unitreerobotics__unitree_rl_gym/upstream"
+  },
+  "family": "python-object",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake",
+    "sim"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/unitreerobotics__unitree_rl_gym",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/unitreerobotics__unitree_rl_gym --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/unitreerobotics__unitree_rl_gym --backend fake --mcp"
+}

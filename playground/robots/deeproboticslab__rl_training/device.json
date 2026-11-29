@@ -1,0 +1,36 @@
+{
+  "name": "robots/deeproboticslab__rl_training",
+  "package": "robots/deeproboticslab__rl_training",
+  "mhs_package": "mhs/MHS/drivers/robots/deeproboticslab__rl_training",
+  "title": "Deep Robotics DR02 AMP locomotion (Isaac Lab training task)",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "Deep Robotics DR02 AMP locomotion (Isaac Lab training task), adapted from deeproboticslab/rl_training. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `cap_world_step_v1`, `reset` and `seed`. `cap_world_step_v1`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/deeproboticslab__rl_training/",
+  "upstream": {
+    "repo_url": "https://github.com/deeproboticslab/rl_training",
+    "commit": "3d05d3b97f7a2390f003547f23a02b3b42eea195",
+    "license": "BSD-3-Clause",
+    "path": "playground/robots/deeproboticslab__rl_training/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/deeproboticslab__rl_training",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/deeproboticslab__rl_training --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/deeproboticslab__rl_training --backend fake --mcp"
+}

@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_cmd_vel` | Publish one geometry_msgs/Twist velocity command on /cf_1/cmd_vel; transmission only |
 | `request_emergency_stop` | Call the swarm-wide /all/emergency Empty service, a motor-cut request whose response means only that the server callback returned; not a confirmed stop |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [larics/mrs_crazyflies](https://github.com/larics/mrs_crazyflies) at `234ac04745a5` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/larics__mrs_crazyflies` only if you need the native backend.

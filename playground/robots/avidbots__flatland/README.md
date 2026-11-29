@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `pause` | Pause the simulated world with the acknowledged pause service |
 | `resume` | Resume the simulated world with the acknowledged resume service |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [avidbots/flatland](https://github.com/avidbots/flatland) at `fd636eea6c28` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/avidbots__flatland` only if you need the native backend.

@@ -1,0 +1,37 @@
+{
+  "name": "labs/valiantandupright__oscilloscope-mcp",
+  "package": "labs/valiantandupright__oscilloscope-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/valiantandupright__oscilloscope-mcp",
+  "title": "Keysight InfiniiVision oscilloscope over SCPI (osc.scope.Scope)",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "Keysight InfiniiVision oscilloscope over SCPI (osc.scope.Scope), adapted from valiantandupright/oscilloscope-mcp. It reads `identity`, `channel1_probe_ratio`, `timebase_mode`, `sample_rate_hz` and 2 more; sets `channel1_display`, `channel1_coupling`, `channel1_scale_v_per_div`, `channel1_offset_v` and 4 more; runs `identify_action`, `measure`, `capture`, `configure_channel` and 6 more. `identify_action`: read the *IDN? identity of the instrument. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/valiantandupright__oscilloscope-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/valiantandupright/oscilloscope-mcp",
+    "commit": "20c25de5a2f01cdf037b10c7d68a170bc233f4c4",
+    "license": "NOASSERTION",
+    "path": "playground/labs/valiantandupright__oscilloscope-mcp/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/valiantandupright__oscilloscope-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/valiantandupright__oscilloscope-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/valiantandupright__oscilloscope-mcp --backend fake --mcp"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "robots/lhy6900__mujoco-viewer-plus",
+  "package": "robots/lhy6900__mujoco-viewer-plus",
+  "mhs_package": "mhs/MHS/drivers/robots/lhy6900__mujoco-viewer-plus",
+  "title": "Unitree G1 humanoid (MuJoCo simulation)",
+  "category": "Simulation",
+  "topic": "humanoid robots",
+  "intro": "Unitree G1 humanoid (MuJoCo simulation), adapted from lhy6900/mujoco-viewer-plus. It reads `time_ms`, `qpos`, `qvel`, `ctrl` and 4 more; runs `step` and `reset`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/lhy6900__mujoco-viewer-plus/",
+  "upstream": {
+    "repo_url": "https://github.com/lhy6900/mujoco-viewer-plus",
+    "commit": "3d2555369ab990cef6f29d8e65f099468c151fe8",
+    "license": "NOASSERTION",
+    "path": "playground/robots/lhy6900__mujoco-viewer-plus/upstream"
+  },
+  "family": "mujoco",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.10",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/lhy6900__mujoco-viewer-plus",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/lhy6900__mujoco-viewer-plus --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/lhy6900__mujoco-viewer-plus --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/lhy6900__mujoco-viewer-plus",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/lhy6900__mujoco-viewer-plus",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/lhy6900__mujoco-viewer-plus --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/lhy6900__mujoco-viewer-plus --backend sim"
+}

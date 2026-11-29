@@ -55,9 +55,49 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `reset` | Reset the simulated world to a scenario start state and return the initial observation. When a seed is supplied the endpoint records it in the receipt; otherwise the endpoint's declared default seed applies. |
 | `seed` | Set the seed used by the simulated world's random number generators for subsequent steps, without resetting the world. The accepted seed is echoed in the receipt. |
 
+## Run it on the real simulator
+
+The package's gate also passed on its real upstream simulator (record of 2026-11-18: linux/arm64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+
+```bash
+git submodule update --init mhs
+python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/erwincoumans__tiny-differentiable-simulator        # the upstream at its pinned commit
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/erwincoumans__tiny-differentiable-simulator
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/erwincoumans__tiny-differentiable-simulator --stdio   # or --mcp
+```
+
+In the OpenAI4S Lab, after the build:
+
+```bash
+openai4s lab add robots/erwincoumans__tiny-differentiable-simulator --backend sim
+```
+
+In any MCP host:
+
+```json
+{
+  "mcpServers": {
+    "tiny-differentiable-simulator-sim": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "mhs",
+        "sim",
+        "serve",
+        "robots/erwincoumans__tiny-differentiable-simulator",
+        "--mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/OpenMHS/MHS/sdk/src"
+      }
+    }
+  }
+}
+```
+
 ## Source and status
 
 - Upstream: [erwincoumans/tiny-differentiable-simulator](https://github.com/erwincoumans/tiny-differentiable-simulator) at `8381b8c9ad7f` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/erwincoumans__tiny-differentiable-simulator` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/erwincoumans__tiny-differentiable-simulator`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/erwincoumans__tiny-differentiable-simulator) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/erwincoumans__tiny-differentiable-simulator/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/erwincoumans__tiny-differentiable-simulator/
-- Validation: contract checked on the fake backend. That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.10, 2026-11-18). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.

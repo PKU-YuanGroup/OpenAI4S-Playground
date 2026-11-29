@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `follow_arm_trajectory` | Send FollowJointTrajectory points; return the controller error_code/error_string |
 | `activate_trajectory_controller` | The declared re-enable after a safety reset: switch joint_trajectory_controller on again through /controller_manager/switch_controller (STRICT), so the trajectory the e-stop dropped is not resumed. On activation the controller holds the state it starts from: the last command-interface values when set_last_command_interface_value_as_state_on_activation (true by default) applies and every state interface has a command interface, else the measured joints. With this deployment's position-only command interface (position and velocity states) that is the measured position; a configuration that also commanded velocity would hold the last position command, which can differ from the measured position |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [blackcoffeerobotics/bcr_arm](https://github.com/blackcoffeerobotics/bcr_arm) at `9bd3d60b306b` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/blackcoffeerobotics__bcr_arm` only if you need the native backend.

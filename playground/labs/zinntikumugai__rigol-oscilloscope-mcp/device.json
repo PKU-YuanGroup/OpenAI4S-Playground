@@ -1,0 +1,37 @@
+{
+  "name": "labs/zinntikumugai__rigol-oscilloscope-mcp",
+  "package": "labs/zinntikumugai__rigol-oscilloscope-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/zinntikumugai__rigol-oscilloscope-mcp",
+  "title": "RIGOL oscilloscope (rigol_oscilloscope_mcp.ScopeDriver)",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "RIGOL oscilloscope (rigol_oscilloscope_mcp.ScopeDriver), adapted from zinntikumugai/rigol-oscilloscope-mcp. It reads `identity`, `channel1_probe_ratio`, `channel1_bandwidth_limit`, `trigger_type` and 2 more; sets `channel1_display`, `channel1_coupling`, `channel1_scale_v_per_div`, `channel1_offset_v` and 2 more; runs `measure`, `configure_trigger`, `run` and `stop_acquisition`. `measure`: read one scalar automatic measurement on channel 1. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/zinntikumugai__rigol-oscilloscope-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/zinntikumugai/rigol-oscilloscope-mcp",
+    "commit": "54a1061e23910d31cb30335fa76600409d92b951",
+    "license": "MIT",
+    "path": "playground/labs/zinntikumugai__rigol-oscilloscope-mcp/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/zinntikumugai__rigol-oscilloscope-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/zinntikumugai__rigol-oscilloscope-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/zinntikumugai__rigol-oscilloscope-mcp --backend fake --mcp"
+}

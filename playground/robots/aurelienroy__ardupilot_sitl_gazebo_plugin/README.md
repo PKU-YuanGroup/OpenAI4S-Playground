@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `take_lapse_lock` | Take the plugin's bounded wall-time lapse lock with the upstream method default horizon of 1 s; this pauses the plugin loop that steps the paused Gazebo world and exchanges packets with ArduPilot SITL, not ArduPilot itself, and the plugin clears the lock automatically when the timer expires |
 | `release_lapse_lock` | Release this driver's lapse lock; succeeds only when the returned holder count is zero, because a positive count means another holder still pauses the loop |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [aurelienroy/ardupilot_sitl_gazebo_plugin](https://github.com/aurelienroy/ardupilot_sitl_gazebo_plugin) at `75430fbc7796` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/aurelienroy__ardupilot_sitl_gazebo_plugin` only if you need the native backend.

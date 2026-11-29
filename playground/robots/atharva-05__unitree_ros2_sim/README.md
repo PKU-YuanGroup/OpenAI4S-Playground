@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_cmd_vel` | Publish one geometry_msgs/Twist velocity setpoint to /cmd_vel for the move_base state machine. The receipt confirms only that rosbridge accepted the publication, not motion, arrival or stopping. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [atharva-05/unitree_ros2_sim](https://github.com/atharva-05/unitree_ros2_sim) at `446597041695` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/atharva-05__unitree_ros2_sim` only if you need the native backend.

@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_odometry`, `read_imu`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [ethz-asl/rotors_simulator](https://github.com/ethz-asl/rotors_simulator) at `cd813b7a8c37` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/ethz-asl__rotors_simulator` only if you need the native backend.

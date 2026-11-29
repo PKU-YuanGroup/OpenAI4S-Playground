@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `drive` | Drive a mobile base with a commanded linear and angular velocity for a bounded duration, or to a target pose. Obstacle and zone limits are enforced by the binding safety envelope. |
 | `stop_motion` | Command both wheel targets to zero through Navigation.move_wheels. The upstream exposes no wheel-velocity readback and no deceleration profile, so the receipt reports that the zero command was applied, not that the simulated base was measured at rest. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [mobile-robots-group-uc3m/adamsim](https://github.com/mobile-robots-group-uc3m/adamsim) at `85a9b1fce83a` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/mobile-robots-group-uc3m__adamsim` only if you need the native backend.

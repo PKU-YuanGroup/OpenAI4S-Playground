@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_odometry`, `read_laser_scan`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [rgnc/enps_dwa](https://github.com/rgnc/enps_dwa) at `ce876244db34` (GPL-3.0); fetch it with `python3 scripts/add_device.py robots/rgnc__enps_dwa` only if you need the native backend.

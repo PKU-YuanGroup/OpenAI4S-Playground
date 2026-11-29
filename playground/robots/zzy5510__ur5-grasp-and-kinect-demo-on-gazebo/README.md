@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `pause` | Pause the Gazebo world with the acknowledged /gazebo/pause_physics service; the receipt is the service acknowledgement, not a stopped-state measurement |
 | `resume` | Resume the Gazebo world with the acknowledged /gazebo/unpause_physics service; an interrupted controller goal may continue after the unpause |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [zzy5510/ur5-grasp-and-kinect-demo-on-gazebo](https://github.com/zzy5510/ur5-grasp-and-kinect-demo-on-gazebo) at `a5b25d72fe76` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/zzy5510__ur5-grasp-and-kinect-demo-on-gazebo` only if you need the native backend.

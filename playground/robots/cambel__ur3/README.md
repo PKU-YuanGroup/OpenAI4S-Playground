@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_joint_states`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [cambel/ur3](https://github.com/cambel/ur3) at `10f96dc362a7` (MIT); fetch it with `python3 scripts/add_device.py robots/cambel__ur3` only if you need the native backend.

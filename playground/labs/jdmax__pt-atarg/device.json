@@ -1,0 +1,37 @@
+{
+  "name": "labs/jdmax__pt-atarg",
+  "package": "labs/jdmax__pt-atarg",
+  "mhs_package": "mhs/MHS/drivers/labs/jdmax__pt-atarg",
+  "title": "Lake Shore Model 218 temperature monitor (devices.ls218.DeviceConnection)",
+  "category": "Thermal and process control",
+  "topic": null,
+  "intro": "Lake Shore Model 218 temperature monitor (devices.ls218.DeviceConnection), adapted from jdmax/pt-atarg. It reads `temperatures` and `read_channels`. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/jdmax__pt-atarg/",
+  "upstream": {
+    "repo_url": "https://github.com/jdmax/pt-atarg",
+    "commit": "476a6a21a7a31d0a457fcb5519a18214cc2b19e0",
+    "license": "NOASSERTION",
+    "path": "playground/labs/jdmax__pt-atarg/upstream"
+  },
+  "family": "python-object",
+  "role": "driver-pack",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/jdmax__pt-atarg",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/jdmax__pt-atarg --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/jdmax__pt-atarg --backend fake --mcp"
+}

@@ -56,6 +56,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `publish_left_thrust_position` | Publish one Float64 command on /wamv/thrusters/left/pos; the receipt is transmission evidence only, not joint motion or stopping. |
 | `publish_right_thrust_position` | Publish one Float64 command on /wamv/thrusters/right/pos; the receipt is transmission evidence only, not joint motion or stopping. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [osrf/vrx](https://github.com/osrf/vrx) at `7609d1bd90ce` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/osrf__vrx` only if you need the native backend.

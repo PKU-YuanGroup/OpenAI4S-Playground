@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `step` | Advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. |
 | `seed` | Set the seed used by the simulated world's random number generators for subsequent steps, without resetting the world. The accepted seed is echoed in the receipt. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [enactic/openarm_maniskill_simulation](https://github.com/enactic/openarm_maniskill_simulation) at `3d3615aadabf` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/enactic__openarm_maniskill_simulation` only if you need the native backend.

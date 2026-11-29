@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_scan`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [rlxai/rbot](https://github.com/rlxai/rbot) at `47af3fc3780b` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/rlxai__rbot` only if you need the native backend.

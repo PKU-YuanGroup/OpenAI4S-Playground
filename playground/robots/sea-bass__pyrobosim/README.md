@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `open_location` | Open a storage location or hallway in the simulated world |
 | `close_location` | Close a storage location or hallway in the simulated world |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [sea-bass/pyrobosim](https://github.com/sea-bass/pyrobosim) at `d33280a4de8f` (MIT); fetch it with `python3 scripts/add_device.py robots/sea-bass__pyrobosim` only if you need the native backend.

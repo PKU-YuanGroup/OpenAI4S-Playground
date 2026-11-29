@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_position_setpoint` | Publish one map-frame local position setpoint to MAVROS; the receipt reports the values handed to rosbridge and is transmission only, not arrival or a stop |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [robin-shaun/xtdrone](https://github.com/robin-shaun/xtdrone) at `671f3d45b22b` (MIT); fetch it with `python3 scripts/add_device.py robots/robin-shaun__xtdrone` only if you need the native backend.

@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_position`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [toppers/hakoniwa-digital-twin](https://github.com/toppers/hakoniwa-digital-twin) at `1a2c15b8aade` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/toppers__hakoniwa-digital-twin` only if you need the native backend.

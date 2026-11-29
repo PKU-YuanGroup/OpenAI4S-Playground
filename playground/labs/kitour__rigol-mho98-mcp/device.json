@@ -1,0 +1,37 @@
+{
+  "name": "labs/kitour__rigol-mho98-mcp",
+  "package": "labs/kitour__rigol-mho98-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/kitour__rigol-mho98-mcp",
+  "title": "RIGOL MHO98 oscilloscope",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "RIGOL MHO98 oscilloscope, adapted from kitour/rigol-mho98-mcp. It reads `identity`, `healthy`, `last_error`, `waveform_points` and 2 more; sets `timebase_scale_s_div`, `timebase_offset_s`, `ch1_scale_v_div`, `ch1_offset_v` and 3 more; runs `set_cursor`, `run_acquisition` and `stop_acquisition`. `set_cursor`: put the manual cursors in TIME mode and set the A/B X screen positions in seconds. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/kitour__rigol-mho98-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/kitour/rigol-mho98-mcp",
+    "commit": "22fc52291dee96b01e75c0e6549c3175d1d5ec35",
+    "license": "MIT",
+    "path": "playground/labs/kitour__rigol-mho98-mcp/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/kitour__rigol-mho98-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/kitour__rigol-mho98-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/kitour__rigol-mho98-mcp --backend fake --mcp"
+}

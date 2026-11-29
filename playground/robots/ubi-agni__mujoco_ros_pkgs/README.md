@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `pause` | Pause the MuJoCo ROS simulator with the acknowledged set_pause service |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [ubi-agni/mujoco_ros_pkgs](https://github.com/ubi-agni/mujoco_ros_pkgs) at `9304ca7ec254` (BSD-3-Clause); fetch it with `python3 scripts/add_device.py robots/ubi-agni__mujoco_ros_pkgs` only if you need the native backend.

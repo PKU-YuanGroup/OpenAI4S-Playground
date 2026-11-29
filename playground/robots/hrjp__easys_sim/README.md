@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `capture` | Capture a single image from a named camera with a declared resolution and exposure and return an image artifact reference. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [hrjp/easys_sim](https://github.com/hrjp/easys_sim) at `65f5daeb8fb8` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/hrjp__easys_sim` only if you need the native backend.

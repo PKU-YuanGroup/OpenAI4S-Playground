@@ -1,0 +1,47 @@
+{
+  "name": "robots/sunnyshi0310__rsr-mjx",
+  "package": "robots/sunnyshi0310__rsr-mjx",
+  "mhs_package": "mhs/MHS/drivers/robots/sunnyshi0310__rsr-mjx",
+  "title": "Unitree Go2 flat-terrain MJCF scene (RSR-MJX)",
+  "category": "Simulation",
+  "topic": "robot arm manipulation",
+  "intro": "Unitree Go2 flat-terrain MJCF scene (RSR-MJX), adapted from sunnyshi0310/rsr-mjx. It reads `time_ms`, `qpos`, `qvel`, `ctrl` and 4 more; runs `step` and `reset`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/sunnyshi0310__rsr-mjx/",
+  "upstream": {
+    "repo_url": "https://github.com/sunnyshi0310/rsr-mjx",
+    "commit": "b2fd0b84865f3c5fa784bc1f0cac410c9d10d67c",
+    "license": "MIT",
+    "path": "playground/robots/sunnyshi0310__rsr-mjx/upstream"
+  },
+  "family": "mujoco",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.10",
+      "checked_at": "2026-11-28"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/sunnyshi0310__rsr-mjx",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/sunnyshi0310__rsr-mjx --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/sunnyshi0310__rsr-mjx --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/sunnyshi0310__rsr-mjx",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/sunnyshi0310__rsr-mjx",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/sunnyshi0310__rsr-mjx --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/sunnyshi0310__rsr-mjx --backend sim"
+}

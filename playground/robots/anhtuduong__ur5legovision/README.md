@@ -56,6 +56,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `pause` | Pause the Gazebo simulation with the acknowledged /gazebo/pause_physics service |
 | `resume` | Resume the Gazebo simulation with the acknowledged /gazebo/unpause_physics service; an interrupted motion callback then continues its old motion |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [anhtuduong/ur5legovision](https://github.com/anhtuduong/ur5legovision) at `7cf487fbadcf` (MIT); fetch it with `python3 scripts/add_device.py robots/anhtuduong__ur5legovision` only if you need the native backend.

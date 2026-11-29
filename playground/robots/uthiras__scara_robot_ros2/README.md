@@ -54,6 +54,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `command_joint_efforts` | Publish one three-element joint effort command on the controller's command topic; the receipt confirms only that rosbridge accepted the publication and reports the efforts sent, not that a controller applied them, that the arm moved, or that it can stop. After an e-stop and reset the world stays paused, and a command sent then acts only when the operator unpauses it |
 | `forward_velocity_kinematics` | Call the observational Forward_Velocity_Kinematics service and return its end-effector velocity values; the service computes from the last joint state and does not command motion |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [uthiras/scara_robot_ros2](https://github.com/uthiras/scara_robot_ros2) at `ece3e91727b0` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/uthiras__scara_robot_ros2` only if you need the native backend.

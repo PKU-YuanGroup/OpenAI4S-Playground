@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `capture_image` | Capture a single image from a named camera with a declared resolution and exposure and return an image artifact reference. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [klintan/ros2_video_streamer](https://github.com/klintan/ros2_video_streamer) at `4fc6d858d748` (MIT); fetch it with `python3 scripts/add_device.py robots/klintan__ros2_video_streamer` only if you need the native backend.

@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `publish_velocity_command` | Publish one PoseStamped velocity setpoint on /robot_velocity_command; the receipt confirms only that rosbridge accepted the publication, not motion, arrival or stopping |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [evronix/quadruped_sim2sim](https://github.com/evronix/quadruped_sim2sim) at `99040173a6ec` (MIT); fetch it with `python3 scripts/add_device.py robots/evronix__quadruped_sim2sim` only if you need the native backend.

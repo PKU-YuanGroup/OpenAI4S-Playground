@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `reset_simulation` | Call the acknowledged /simulation/sim_reset service with the fixed frame_id spot, an optional base pose and optional 12 hinge positions. The callback calls mj_resetData, zeroes cached commands and returns is_success; it does not pause the physics loop. |
 | `reset_safe_state` | Reset simulated data to the model defaults plus the fixed base pose with the acknowledged /simulation/sim_reset service. The callback calls mj_resetData and zeroes every cached actuator command; the MuJoCo physics loop keeps running. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [mindspaceinc/spot-mujoco-ros2](https://github.com/mindspaceinc/spot-mujoco-ros2) at `1e07b87745ab` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/mindspaceinc__spot-mujoco-ros2` only if you need the native backend.

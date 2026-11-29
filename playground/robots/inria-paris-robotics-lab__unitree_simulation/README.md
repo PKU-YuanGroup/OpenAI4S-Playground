@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `reset_simulation` | Publish Empty on /reset; the node calls simulator.reset() and may unlock the base. A reset is not a stop: last_cmd_msg is kept and the timer keeps stepping. |
 | `unlock_base` | Publish Empty on /unlock_base; the callback releases the fixed base constraint. Not a stop and has no acknowledgement. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [inria-paris-robotics-lab/unitree_simulation](https://github.com/inria-paris-robotics-lab/unitree_simulation) at `b53b31bc0757` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/inria-paris-robotics-lab__unitree_simulation` only if you need the native backend.

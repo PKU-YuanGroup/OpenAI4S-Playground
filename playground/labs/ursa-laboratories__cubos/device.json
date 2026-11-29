@@ -1,0 +1,37 @@
+{
+  "name": "labs/ursa-laboratories__cubos",
+  "package": "labs/ursa-laboratories__cubos",
+  "mhs_package": "mhs/MHS/drivers/labs/ursa-laboratories__cubos",
+  "title": "CubOS gantry (cubos.gantry.gantry:Gantry)",
+  "category": "Robot arms and grippers",
+  "topic": null,
+  "intro": "CubOS gantry (cubos.gantry.gantry:Gantry), adapted from ursa-laboratories/cubos. It reads `position`, `status` and `healthy`; runs `home_axes`, `cartesian_pose`, `stop_motion` and `resume_motion`. `home_axes`: home all axes with GRBL's standard homing command; the native home takes no speed or axis selection. A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/ursa-laboratories__cubos/",
+  "upstream": {
+    "repo_url": "https://github.com/ursa-laboratories/cubos",
+    "commit": "38ccd0e7109926ac54cc90b018ff674161f87031",
+    "license": "MIT",
+    "path": "playground/labs/ursa-laboratories__cubos/upstream"
+  },
+  "family": "python-object",
+  "role": "driver-pack",
+  "mode": "hardware",
+  "risk": "R2",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/ursa-laboratories__cubos",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/ursa-laboratories__cubos --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/ursa-laboratories__cubos --backend fake --mcp"
+}

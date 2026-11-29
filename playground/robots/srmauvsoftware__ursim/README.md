@@ -49,6 +49,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 - **Reads:** `read_depth`, `read_heading`, `read_imu`
 - **Sets:** —
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [srmauvsoftware/ursim](https://github.com/srmauvsoftware/ursim) at `feb7d257e61f` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/srmauvsoftware__ursim` only if you need the native backend.

@@ -1,0 +1,36 @@
+{
+  "name": "robots/ferrolho__rotary-inverted-pendulum",
+  "package": "robots/ferrolho__rotary-inverted-pendulum",
+  "mhs_package": "mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum",
+  "title": "Rotary inverted pendulum (MuJoCo Gymnasium environment)",
+  "category": "Simulation",
+  "topic": null,
+  "intro": "Rotary inverted pendulum (MuJoCo Gymnasium environment), adapted from ferrolho/rotary-inverted-pendulum. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/robots/ferrolho__rotary-inverted-pendulum/",
+  "upstream": {
+    "repo_url": "https://github.com/ferrolho/rotary-inverted-pendulum",
+    "commit": "bd911756ec8d14947a29ae582721f067b47d8847",
+    "license": "MIT",
+    "path": "playground/robots/ferrolho__rotary-inverted-pendulum/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add robots/ferrolho__rotary-inverted-pendulum",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum --backend fake --mcp"
+}

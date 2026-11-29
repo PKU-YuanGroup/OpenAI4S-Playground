@@ -1,0 +1,36 @@
+{
+  "name": "labs/ad-sdl__digitaltwin",
+  "package": "labs/ad-sdl__digitaltwin",
+  "mhs_package": "mhs/MHS/drivers/labs/ad-sdl__digitaltwin",
+  "title": "AD-SDL Digital Twin centrifuge bimanual OpenArm Mimic environment",
+  "category": "Simulation",
+  "topic": "wet-lab automation and chemistry",
+  "intro": "AD-SDL Digital Twin centrifuge bimanual OpenArm Mimic environment, adapted from ad-sdl/digitaltwin. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "website": "https://mhs.openai4s.org/market/labs/ad-sdl__digitaltwin/",
+  "upstream": {
+    "repo_url": "https://github.com/ad-sdl/digitaltwin",
+    "commit": "c8dfbd5998462d6fd0c1afb197f66b5a52c2d126",
+    "license": "NOASSERTION",
+    "path": "playground/labs/ad-sdl__digitaltwin/upstream"
+  },
+  "family": "gymnasium",
+  "role": "sim-env",
+  "mode": "simulated",
+  "risk": "R0",
+  "backends": [
+    "fake"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/ad-sdl__digitaltwin",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/ad-sdl__digitaltwin --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/ad-sdl__digitaltwin --backend fake --mcp"
+}

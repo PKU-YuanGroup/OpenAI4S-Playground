@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `pause_physics` | Call the acknowledged /gazebo/pause_physics std_srvs/Empty service; this is the declared simulated safe state and the native e-stop binding |
 | `unpause_physics` | Call the acknowledged /gazebo/unpause_physics std_srvs/Empty service; an ordinary command, refused while the e-stop latch is engaged |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [disaster-robotics-proalertas/usv_sim_lsa](https://github.com/disaster-robotics-proalertas/usv_sim_lsa) at `61e8f4a5f78f` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/disaster-robotics-proalertas__usv_sim_lsa` only if you need the native backend.

@@ -53,6 +53,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | --- | --- |
 | `capture` | Capture a single image from a named camera with a declared resolution and exposure and return an image artifact reference. |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [goanywherenus/sim_igibson_ros](https://github.com/goanywherenus/sim_igibson_ros) at `cf9a546437e0` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/goanywherenus__sim_igibson_ros` only if you need the native backend.

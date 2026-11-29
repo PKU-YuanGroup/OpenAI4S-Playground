@@ -55,6 +55,10 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `enable_motors` | Send the fixed EnableMotors enable=true request on /uav1/enable_motors; success is the service response flag, not a sensed motor state |
 | `land` | Land below the current pose and disable motors through hector_uav_msgs/LandingAction; an ordinary command, not a stop: its pose goal re-enables the motors first |
 
+## The real simulator
+
+No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+
 ## Source and status
 
 - Upstream: [coppolam/ros_mav_swarm_simulator](https://github.com/coppolam/ros_mav_swarm_simulator) at `eca05eaaecc0` (NOASSERTION); fetch it with `python3 scripts/add_device.py robots/coppolam__ros_mav_swarm_simulator` only if you need the native backend.

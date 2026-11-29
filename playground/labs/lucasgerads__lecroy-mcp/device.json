@@ -1,0 +1,37 @@
+{
+  "name": "labs/lucasgerads__lecroy-mcp",
+  "package": "labs/lucasgerads__lecroy-mcp",
+  "mhs_package": "mhs/MHS/drivers/labs/lucasgerads__lecroy-mcp",
+  "title": "LeCroy MAUI oscilloscope (LeCroyScope)",
+  "category": "Electronics and measurement",
+  "topic": null,
+  "intro": "LeCroy MAUI oscilloscope (LeCroyScope), adapted from lucasgerads/lecroy-mcp. It reads `identity`, `family`, `channels`, `bandwidth_mhz` and 3 more; sets `vdiv`, `offset`, `coupling`, `attenuation` and 4 more; runs `arm`, `force_trigger`, `measure` and `calibrate`. `arm`: arm the scope for one acquisition (ARM). A hardware driver: the market serves its fake backend, so no instrument is needed.",
+  "website": "https://mhs.openai4s.org/market/labs/lucasgerads__lecroy-mcp/",
+  "upstream": {
+    "repo_url": "https://github.com/lucasgerads/lecroy-mcp",
+    "commit": "3c866b341605ca689069d729c7b918f1c725d2e6",
+    "license": "AGPL-3.0",
+    "path": "playground/labs/lucasgerads__lecroy-mcp/upstream"
+  },
+  "family": "python-object",
+  "role": "device-driver",
+  "mode": "hardware",
+  "risk": "R1",
+  "backends": [
+    "fake",
+    "hardware"
+  ],
+  "validation": {
+    "backend": "fake",
+    "status": "contract_checked"
+  },
+  "validations": [
+    {
+      "backend": "fake",
+      "status": "contract_checked"
+    }
+  ],
+  "install_openai4s": "openai4s lab add labs/lucasgerads__lecroy-mcp",
+  "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/lucasgerads__lecroy-mcp --backend fake --port 7400",
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/labs/lucasgerads__lecroy-mcp --backend fake --mcp"
+}
