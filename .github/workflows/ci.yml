@@ -1,0 +1,52 @@
+# OpenAI4S-Playground continuous integration.
+#
+# The catalogue (devices.json, CATALOG.md, one folder per device) is generated from the market index of the pinned
+# OpenMHS submodule. This workflow checks that what is committed is what the generator writes for the pin, and
+# that a handful of devices answer on their fake backend with the pinned SDK. No upstream checkout is fetched and
+# no simulator is installed: a device's real simulator is checked in OpenMHS (sim.lock.json), not here.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONPATH: mhs/MHS/sdk/src
+
+jobs:
+  catalogue:
+    name: catalogue and smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The OpenMHS submodule only (upstream checkouts are fetched on demand)
+        run: git submodule update --init --depth 1 mhs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The catalogue is what the generator writes for the pinned market
+        run: python3 scripts/sync_devices.py --check
+      - name: The pinned market index matches the pinned driver packages
+        run: |
+          python3 mhs/MHS/sdk/tools/sync_data.py
+          python3 -m mhs market build --check
+      - name: Five simulated devices pass the conformance suite on their fake backend
+        run: |
+          # Gymnasium-family devices: their fakes need no upstream checkout (a MuJoCo-family device loads its model
+          # from the checkout and is not in this list).
+          for d in robots/huggingface__gym-pusht robots/farama-foundation__gymnasium labs/jjgoings__gym-muller_brown \
+                   robots/qgallouedec__panda-gym labs/chemgymrl__chemgymrl; do
+            echo "::group::$d"
+            python3 -m mhs conform "mhs/MHS/drivers/$d" --backend fake --profile MHS-Sim --level CL3
+            echo "::endgroup::"
+          done
