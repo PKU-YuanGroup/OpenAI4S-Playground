@@ -57,7 +57,7 @@ In any MCP host (Claude Desktop, Cursor, …):
 
 ## Run it on the real simulator
 
-The package's gate also passed on its real upstream simulator (record of 2026-11-18: linux/arm64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+The package's gate also passed on its real upstream simulator (record of 2026-11-28: linux/arm64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
 
 ```bash
 git submodule update --init mhs
@@ -100,4 +100,4 @@ In any MCP host:
 - Upstream: [qgallouedec/panda-gym](https://github.com/qgallouedec/panda-gym) at `10c4d8adaab0` (MIT); fetch it with `python3 scripts/add_device.py robots/qgallouedec__panda-gym` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/qgallouedec__panda-gym`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/qgallouedec__panda-gym) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/qgallouedec__panda-gym/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/qgallouedec__panda-gym/
-- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.10, 2026-11-18). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.10, 2026-11-28). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.

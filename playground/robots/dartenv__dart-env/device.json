@@ -34,7 +34,7 @@
       "status": "contract_checked",
       "platform": "linux/arm64",
       "python": "3.10",
-      "checked_at": "2026-11-17"
+      "checked_at": "2026-11-29"
     }
   ],
   "install_openai4s": "openai4s lab add robots/dartenv__dart-env",

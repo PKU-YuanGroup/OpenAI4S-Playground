@@ -55,13 +55,49 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `open_location` | Open a storage location or hallway in the simulated world |
 | `close_location` | Close a storage location or hallway in the simulated world |
 
-## The real simulator
+## Run it on the real simulator
 
-No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+The package's gate also passed on its real upstream simulator (record of 2026-11-29: linux/arm64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+
+```bash
+git submodule update --init mhs
+python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/sea-bass__pyrobosim        # the upstream at its pinned commit
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/sea-bass__pyrobosim
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/sea-bass__pyrobosim --stdio   # or --mcp
+```
+
+In the OpenAI4S Lab, after the build:
+
+```bash
+openai4s lab add robots/sea-bass__pyrobosim --backend sim
+```
+
+In any MCP host:
+
+```json
+{
+  "mcpServers": {
+    "pyrobosim-sim": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "mhs",
+        "sim",
+        "serve",
+        "robots/sea-bass__pyrobosim",
+        "--mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/OpenMHS/MHS/sdk/src"
+      }
+    }
+  }
+}
+```
 
 ## Source and status
 
 - Upstream: [sea-bass/pyrobosim](https://github.com/sea-bass/pyrobosim) at `d33280a4de8f` (MIT); fetch it with `python3 scripts/add_device.py robots/sea-bass__pyrobosim` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/sea-bass__pyrobosim`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/sea-bass__pyrobosim) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/sea-bass__pyrobosim/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/sea-bass__pyrobosim/
-- Validation: contract checked on the fake backend. That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.10, 2026-11-29). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
