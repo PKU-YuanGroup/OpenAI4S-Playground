@@ -18,7 +18,8 @@
   "mode": "simulated",
   "risk": "R0",
   "backends": [
-    "fake"
+    "fake",
+    "sim"
   ],
   "validation": {
     "backend": "fake",
@@ -34,7 +35,7 @@
       "status": "contract_checked",
       "platform": "linux/arm64",
       "python": "3.10",
-      "checked_at": "2026-11-18"
+      "checked_at": "2026-11-29"
     }
   ],
   "install_openai4s": "openai4s lab add robots/google-research__robodesk",

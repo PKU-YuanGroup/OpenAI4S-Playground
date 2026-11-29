@@ -57,7 +57,7 @@ In any MCP host (Claude Desktop, Cursor, …):
 
 ## Run it on the real simulator
 
-The package's gate also passed on its real upstream simulator (record of 2026-11-17: linux/arm64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+The package's gate also passed on its real upstream simulator (record of 2026-11-28: linux/arm64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
 
 ```bash
 git submodule update --init mhs
@@ -100,4 +100,4 @@ In any MCP host:
 - Upstream: [damat-le/gym-simplegrid](https://github.com/damat-le/gym-simplegrid) at `6ded2fcf6847` (Apache-2.0); fetch it with `python3 scripts/add_device.py robots/damat-le__gym-simplegrid` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/damat-le__gym-simplegrid`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/damat-le__gym-simplegrid) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/damat-le__gym-simplegrid/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/damat-le__gym-simplegrid/
-- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.10, 2026-11-17). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.10, 2026-11-28). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.

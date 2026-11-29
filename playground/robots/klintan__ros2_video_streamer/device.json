@@ -28,9 +28,20 @@
     {
       "backend": "fake",
       "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/arm64",
+      "python": "3.10",
+      "checked_at": "2026-11-29"
     }
   ],
   "install_openai4s": "openai4s lab add robots/klintan__ros2_video_streamer",
   "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/klintan__ros2_video_streamer --backend fake --port 7400",
-  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/klintan__ros2_video_streamer --backend fake --mcp"
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/klintan__ros2_video_streamer --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/klintan__ros2_video_streamer",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/klintan__ros2_video_streamer",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/klintan__ros2_video_streamer --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/klintan__ros2_video_streamer --backend sim"
 }

@@ -2,7 +2,7 @@
 
 `robots/kautenja__nes-py` · Simulation · simulation · risk R0 · licence MIT
 
-nes-py NES environment, adapted from kautenja/nes-py. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset` and `seed`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.
+nes-py NES environment, adapted from kautenja/nes-py. It reads `observation`, `reward`, `terminated`, `truncated` and 4 more; runs `step`, `reset`, `seed` and `cap_world_render_v1`. `step`: advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. A simulator: the market serves it with a stand-in that needs no simulator install.
 
 ## Install in one command
 
@@ -54,10 +54,11 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `step` | Advance the simulated world by a bounded number of fixed timesteps, optionally applying an action for each step, and return the resulting observation and terminal flags. |
 | `reset` | Reset the simulated world to a scenario start state and return the initial observation. When a seed is supplied the endpoint records it in the receipt; otherwise the endpoint's declared default seed applies. |
 | `seed` | Set the seed used by the simulated world's random number generators for subsequent steps, without resetting the world. The accepted seed is echoed in the receipt. |
+| `cap_world_render_v1` | Render the current simulated world through a named camera and return an image artifact reference. Rendering does not advance simulated time. |
 
 ## Run it on the real simulator
 
-The package's gate also passed on its real upstream simulator (record of 2026-11-18: linux/arm64, Python 3.13). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+The package's gate also passed on its real upstream simulator (record of 2026-11-29: linux/arm64, Python 3.13). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
 
 ```bash
 git submodule update --init mhs
@@ -100,4 +101,4 @@ In any MCP host:
 - Upstream: [kautenja/nes-py](https://github.com/kautenja/nes-py) at `8d27b099f24a` (MIT); fetch it with `python3 scripts/add_device.py robots/kautenja__nes-py` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/kautenja__nes-py`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/kautenja__nes-py) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/kautenja__nes-py/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/kautenja__nes-py/
-- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.13, 2026-11-18). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/arm64, Python 3.13, 2026-11-29). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
