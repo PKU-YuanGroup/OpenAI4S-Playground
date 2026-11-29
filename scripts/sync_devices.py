@@ -40,12 +40,85 @@ def devices():
             "family": entry.get("family"), "role": entry.get("role"),
             "mode": entry["mode"], "risk": entry["risk"], "backends": entry["backends"],
             "validation": {"backend": "fake", "status": entry.get("evidence", "contract_checked")},
+            "validations": validations(entry),
             "install_openai4s": entry["install"]["openai4s"],
             "serve_http": f"PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve {served} --backend fake --port 7400",
             "serve_mcp": f"PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve {served} --backend fake --mcp",
+            **simulator_commands(entry, served),
             "_entry": entry,
         })
     return rows
+
+
+def validations(entry):
+    """Every backend the package's gate passed on. `validation` (the fake backend) stays as consumers know it."""
+    rows = [{"backend": "fake", "status": entry.get("evidence", "contract_checked")}]
+    sim = entry.get("sim")
+    if sim:
+        rows.append({"backend": "sim", "status": sim.get("status", "contract_checked"),
+                     "platform": sim.get("platform"), "python": sim.get("python"),
+                     "checked_at": sim.get("checked_at")})
+    return rows
+
+
+def simulator_commands(entry, served):
+    """Commands that run a package on its real upstream simulator; only for a package with a simulator record."""
+    if not entry.get("sim"):
+        return {}
+    key = entry["id"]
+    return {
+        "fetch_upstream": f"python3 mhs/tools/fetch_clone.py {served}",
+        "build_sim": f"PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build {key}",
+        "serve_sim": f"PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve {key} --stdio",
+        "install_openai4s_sim": f"{entry['install']['openai4s']} --backend sim",
+    }
+
+
+def simulator_section(row):
+    """README section for a simulation: how to run the real simulator, or that no record exists yet."""
+    sim = row["_entry"].get("sim")
+    if row["mode"] != "simulated":
+        return []
+    if not sim:
+        return [
+            "## The real simulator",
+            "",
+            "No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The "
+            "upstream simulator has not been run through OpenMHS for this package.",
+            "",
+        ]
+    short = row["package"].split("/", 1)[-1].split("__", 1)[-1]
+    mcp = json.dumps({"mcpServers": {short + "-sim": {
+        "command": "python3", "args": ["-m", "mhs", "sim", "serve", row["package"], "--mcp"],
+        "env": {"PYTHONPATH": "/path/to/OpenMHS/MHS/sdk/src"}}}}, indent=2)
+    return [
+        "## Run it on the real simulator",
+        "",
+        f"The package's gate also passed on its real upstream simulator (record of {sim.get('checked_at')}: "
+        f"{sim.get('platform')}, Python {sim.get('python')}). Build that environment once; a container runtime "
+        "(docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside "
+        "the container, which has no network while it serves:",
+        "",
+        "```bash",
+        "git submodule update --init mhs",
+        row["fetch_upstream"] + "        # the upstream at its pinned commit",
+        row["build_sim"],
+        row["serve_sim"] + "   # or --mcp",
+        "```",
+        "",
+        "In the OpenAI4S Lab, after the build:",
+        "",
+        "```bash",
+        row["install_openai4s_sim"],
+        "```",
+        "",
+        "In any MCP host:",
+        "",
+        "```json",
+        mcp,
+        "```",
+        "",
+    ]
 
 
 def _names(items):
@@ -104,6 +177,11 @@ def device_readme(row):
     ]
     if actions:
         lines += ["| Action | What it does |", "| --- | --- |", actions, ""]
+    lines += simulator_section(row)
+    sim = entry.get("sim")
+    checked = ("contract checked on the fake backend and on the real upstream simulator "
+               f"({sim.get('platform')}, Python {sim.get('python')}, {sim.get('checked_at')})" if sim
+               else "contract checked on the fake backend")
     lines += [
         "## Source and status",
         "",
@@ -114,7 +192,7 @@ def device_readme(row):
         f"(https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/{row['package']}) · "
         f"[REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/{row['package']}/REFERENCE.md)",
         f"- Website: {row['website']}",
-        "- Validation: contract checked on the fake backend. That is not a hardware qualification; "
+        f"- Validation: {checked}. That is not a hardware qualification; "
         "driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.",
         "",
     ]
@@ -131,17 +209,22 @@ def catalog(rows):
         "",
         f"{len(rows)} OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with",
         "`openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on",
-        f"[{SITE}/market/]({SITE}/market/).",
+        f"[{SITE}/market/]({SITE}/market/). \"Checked on\" lists the backends the package's gate passed on: "
+        f"{sum(1 for r in rows if len(r['validations']) > 1)} simulations also passed on their real upstream "
+        "simulator and can be run there (`--backend sim`).",
         "",
         " · ".join(f"[{c} ({len(groups[c])})](#{c.lower().replace(' ', '-')})" for c in order),
         "",
     ]
     for category in order:
-        out += [f"## {category}", "", "| Device | Mode | Risk | Install |", "| --- | --- | --- | --- |"]
+        out += [f"## {category}", "", "| Device | Mode | Risk | Checked on | Install |",
+                "| --- | --- | --- | --- | --- |"]
         for row in sorted(groups[category], key=lambda r: r["title"].lower()):
             title = row["title"].replace("|", "\\|")
+            checked = ", ".join("real simulator" if v["backend"] == "sim" else v["backend"]
+                                for v in row["validations"])
             out.append(f"| [{title}](playground/{row['name']}/README.md) | {row['mode']} | {row['risk']} | "
-                       f"`openai4s lab add {row['package']}` |")
+                       f"{checked} | `openai4s lab add {row['package']}` |")
         out.append("")
     return "\n".join(out)
 
