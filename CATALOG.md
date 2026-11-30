@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 175 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 176 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -46,7 +46,7 @@
 | [Booster T1 MotionTracking-v0 (Isaac Lab manager-based environment)](playground/robots/boosterrobotics__booster_train/README.md) | simulated | R0 | fake | `openai4s lab add robots/boosterrobotics__booster_train` |
 | [Botianhao humanoid MuJoCo model](playground/robots/botianhao__humanoid_control/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/botianhao__humanoid_control` |
 | [BrickSim state-based Lego assemble-brick environment (Isaac Lab)](playground/robots/intelligent-control-lab__bricksim/README.md) | simulated | R0 | fake | `openai4s lab add robots/intelligent-control-lab__bricksim` |
-| [bsk_rl SatelliteTasking-v1 (satellite tasking simulation)](playground/robots/avslab__bsk_rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/avslab__bsk_rl` |
+| [bsk_rl SatelliteTasking-v1 (satellite tasking simulation)](playground/robots/avslab__bsk_rl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/avslab__bsk_rl` |
 | [Building Energy Storage Simulation (battery, solar and price-varying grid)](playground/robots/tobirohrer__building-energy-storage-simulation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/tobirohrer__building-energy-storage-simulation` |
 | [CALVIN PlayTableSimEnv (PyBullet table-top environment)](playground/robots/mees__calvin_env/README.md) | simulated | R0 | fake | `openai4s lab add robots/mees__calvin_env` |
 | [Care-O-bot Gazebo simulation scene](playground/robots/ipa320__cob_simulation/README.md) | simulated | R0 | fake | `openai4s lab add robots/ipa320__cob_simulation` |
