@@ -11379,11 +11379,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/aisenginn__evogym_data_generation",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/aisenginn__evogym_data_generation --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/aisenginn__evogym_data_generation --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/aisenginn__evogym_data_generation --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/aisenginn__evogym_data_generation",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/aisenginn__evogym_data_generation",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/aisenginn__evogym_data_generation --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/aisenginn__evogym_data_generation --backend sim"
     },
     {
       "name": "robots/akselov__digital-twin-opcua",
@@ -11679,11 +11690,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.11",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/amathislab__musclemimic",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/amathislab__musclemimic --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/amathislab__musclemimic --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/amathislab__musclemimic --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/amathislab__musclemimic",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/amathislab__musclemimic",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/amathislab__musclemimic --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/amathislab__musclemimic --backend sim"
     },
     {
       "name": "robots/amathislab__musclemimic_models",
@@ -13007,11 +13029,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/benelot__pybullet-gym",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/benelot__pybullet-gym --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/benelot__pybullet-gym --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/benelot__pybullet-gym --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/benelot__pybullet-gym",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/benelot__pybullet-gym",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/benelot__pybullet-gym --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/benelot__pybullet-gym --backend sim"
     },
     {
       "name": "robots/benykoz__gym_px4",
@@ -13556,11 +13589,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/carlosferrazza__humanoid-bench",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/carlosferrazza__humanoid-bench --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/carlosferrazza__humanoid-bench --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/carlosferrazza__humanoid-bench --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/carlosferrazza__humanoid-bench",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/carlosferrazza__humanoid-bench",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/carlosferrazza__humanoid-bench --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/carlosferrazza__humanoid-bench --backend sim"
     },
     {
       "name": "robots/carolzyy__modesuite",
@@ -13758,11 +13802,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/amd64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/chanjin926__prompt2pose",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/chanjin926__prompt2pose --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/chanjin926__prompt2pose --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/chanjin926__prompt2pose --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/chanjin926__prompt2pose",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/chanjin926__prompt2pose",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/chanjin926__prompt2pose --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/chanjin926__prompt2pose --backend sim"
     },
     {
       "name": "robots/chauby__coppeliasimrl",
@@ -14655,11 +14710,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/darshmenon__ur3_ros2_pick_and_place",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/darshmenon__ur3_ros2_pick_and_place --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/darshmenon__ur3_ros2_pick_and_place --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/darshmenon__ur3_ros2_pick_and_place --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/darshmenon__ur3_ros2_pick_and_place",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/darshmenon__ur3_ros2_pick_and_place",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/darshmenon__ur3_ros2_pick_and_place --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/darshmenon__ur3_ros2_pick_and_place --backend sim"
     },
     {
       "name": "robots/dartenv__dart-env",
@@ -15262,11 +15328,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/amd64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/duburcqa__jiminy",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/duburcqa__jiminy --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/duburcqa__jiminy --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/duburcqa__jiminy --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/duburcqa__jiminy",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/duburcqa__jiminy",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/duburcqa__jiminy --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/duburcqa__jiminy --backend sim"
     },
     {
       "name": "robots/duckietown__gym-duckietown",
@@ -15382,11 +15459,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/eanswer__tactilesimulation",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/eanswer__tactilesimulation --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/eanswer__tactilesimulation --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/eanswer__tactilesimulation --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/eanswer__tactilesimulation",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/eanswer__tactilesimulation",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/eanswer__tactilesimulation --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/eanswer__tactilesimulation --backend sim"
     },
     {
       "name": "robots/ebim-benchmark__benchmark",
@@ -16998,11 +17086,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.12",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/ferrolho__rotary-inverted-pendulum",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/ferrolho__rotary-inverted-pendulum",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/ferrolho__rotary-inverted-pendulum",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/ferrolho__rotary-inverted-pendulum --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/ferrolho__rotary-inverted-pendulum --backend sim"
     },
     {
       "name": "robots/field-robotics-lab__dave",
@@ -17464,11 +17563,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/amd64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/gongxudong__fly-craft",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/gongxudong__fly-craft --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/gongxudong__fly-craft --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/gongxudong__fly-craft --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/gongxudong__fly-craft",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/gongxudong__fly-craft",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/gongxudong__fly-craft --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/gongxudong__fly-craft --backend sim"
     },
     {
       "name": "robots/google-deepmind__aloha_sim",
@@ -18978,11 +19088,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/ian-chuang__homestri-ur5e-rl",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ian-chuang__homestri-ur5e-rl --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ian-chuang__homestri-ur5e-rl --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/ian-chuang__homestri-ur5e-rl --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/ian-chuang__homestri-ur5e-rl",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/ian-chuang__homestri-ur5e-rl",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/ian-chuang__homestri-ur5e-rl --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/ian-chuang__homestri-ur5e-rl --backend sim"
     },
     {
       "name": "robots/ian-chuang__manipulator-mujoco",
@@ -21280,11 +21401,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/learnsyslab__safe-control-gym",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/learnsyslab__safe-control-gym --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/learnsyslab__safe-control-gym --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/learnsyslab__safe-control-gym --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/learnsyslab__safe-control-gym",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/learnsyslab__safe-control-gym",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/learnsyslab__safe-control-gym --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/learnsyslab__safe-control-gym --backend sim"
     },
     {
       "name": "robots/leekwoon__nav-gym",
@@ -22413,11 +22545,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/amd64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/mani-skill__maniskill",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/mani-skill__maniskill --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/mani-skill__maniskill --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/mani-skill__maniskill --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/mani-skill__maniskill",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/mani-skill__maniskill",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/mani-skill__maniskill --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/mani-skill__maniskill --backend sim"
     },
     {
       "name": "robots/maniparena__maniparena-sim",
@@ -24235,11 +24378,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/openai__multiagent-particle-envs",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/openai__multiagent-particle-envs --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/openai__multiagent-particle-envs --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/openai__multiagent-particle-envs --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/openai__multiagent-particle-envs",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/openai__multiagent-particle-envs",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/openai__multiagent-particle-envs --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/openai__multiagent-particle-envs --backend sim"
     },
     {
       "name": "robots/openai__robogym",
@@ -29574,11 +29728,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/arm64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/vcl-hnu__surgvla",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/vcl-hnu__surgvla --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/vcl-hnu__surgvla --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/vcl-hnu__surgvla --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/vcl-hnu__surgvla",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/vcl-hnu__surgvla",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/vcl-hnu__surgvla --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/vcl-hnu__surgvla --backend sim"
     },
     {
       "name": "robots/vikashplus__adroit",
@@ -30384,11 +30549,22 @@
         {
           "backend": "fake",
           "status": "contract_checked"
+        },
+        {
+          "backend": "sim",
+          "status": "contract_checked",
+          "platform": "linux/amd64",
+          "python": "3.10",
+          "checked_at": "2026-11-29"
         }
       ],
       "install_openai4s": "openai4s lab add robots/yzqin__dexpoint-release",
       "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/yzqin__dexpoint-release --backend fake --port 7400",
-      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/yzqin__dexpoint-release --backend fake --mcp"
+      "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/yzqin__dexpoint-release --backend fake --mcp",
+      "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/yzqin__dexpoint-release",
+      "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/yzqin__dexpoint-release",
+      "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/yzqin__dexpoint-release --stdio",
+      "install_openai4s_sim": "openai4s lab add robots/yzqin__dexpoint-release --backend sim"
     },
     {
       "name": "robots/zayfod__pycozmo",

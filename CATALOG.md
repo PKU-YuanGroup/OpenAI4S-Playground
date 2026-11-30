@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 159 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 175 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -73,7 +73,7 @@
 | [deformable_gym FloatingMiaGraspInsole-v0 (PyBullet simulation)](playground/robots/dfki-ric__deformable_gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/dfki-ric__deformable_gym` |
 | [DexArt laptop task (allegro hand + xArm6, Sapien)](playground/robots/kami-code__dexart-release/README.md) | simulated | R0 | fake | `openai4s lab add robots/kami-code__dexart-release` |
 | [DexJoCo bimanual assembly (MuJoCo scene)](playground/robots/brave-eai__dexjoco/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/brave-eai__dexjoco` |
-| [DexPoint Allegro relocation (SAPIEN manipulation simulation)](playground/robots/yzqin__dexpoint-release/README.md) | simulated | R0 | fake | `openai4s lab add robots/yzqin__dexpoint-release` |
+| [DexPoint Allegro relocation (SAPIEN manipulation simulation)](playground/robots/yzqin__dexpoint-release/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/yzqin__dexpoint-release` |
 | [DexRobot DexHand021 (Isaac Gym environment)](playground/robots/dexrobot__dexrobot_isaac/README.md) | simulated | R0 | fake | `openai4s lab add robots/dexrobot__dexrobot_isaac` |
 | [Dexterous Gym EggHandOver-v0 (two fixed Shadow hands, egg handover)](playground/robots/henrycharlesworth__dexterous-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/henrycharlesworth__dexterous-gym` |
 | [DexVerse GraspKettle (floating right Shadow hand, Isaac Lab)](playground/robots/ycyao216__dexverse/README.md) | simulated | R0 | fake | `openai4s lab add robots/ycyao216__dexverse` |
@@ -93,7 +93,7 @@
 | [EgoVLA Humanoid-Base-v0 (Isaac Lab benchmark)](playground/robots/quincy-u__ego_humanoid_manipulation_benchmark/README.md) | simulated | R0 | fake | `openai4s lab add robots/quincy-u__ego_humanoid_manipulation_benchmark` |
 | [EngineAI ZqSA01 humanoid (MuJoCo model)](playground/robots/engineai-robotics__engineai_legged_gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/engineai-robotics__engineai_legged_gym` |
 | [ENPS-DWA social navigation simulator](playground/robots/rgnc__enps_dwa/README.md) | simulated | R0 | fake | `openai4s lab add robots/rgnc__enps_dwa` |
-| [Evogym Walker-v0 (soft-robot locomotion)](playground/robots/aisenginn__evogym_data_generation/README.md) | simulated | R0 | fake | `openai4s lab add robots/aisenginn__evogym_data_generation` |
+| [Evogym Walker-v0 (soft-robot locomotion)](playground/robots/aisenginn__evogym_data_generation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/aisenginn__evogym_data_generation` |
 | [evronix quadruped ROS 2 Gazebo sim2sim](playground/robots/evronix__quadruped_sim2sim/README.md) | simulated | R2 | fake | `openai4s lab add robots/evronix__quadruped_sim2sim` |
 | [Factor-World Sawyer nut assembly (Meta-World assembly-v2, simulated)](playground/robots/rlagent__factor-world/README.md) | simulated | R0 | fake | `openai4s lab add robots/rlagent__factor-world` |
 | [fancy_gym SimpleReacher-v0 (classic control)](playground/robots/alrhub__fancy_gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/alrhub__fancy_gym` |
@@ -107,7 +107,7 @@
 | [Flightmare vectorized quadrotor environment](playground/robots/uzh-rpg__flightmare/README.md) | simulated | R0 | fake | `openai4s lab add robots/uzh-rpg__flightmare` |
 | [FluidLab Circulation-v0 (indoor air circulation)](playground/robots/zhouxian__fluidlab/README.md) | simulated | R0 | fake | `openai4s lab add robots/zhouxian__fluidlab` |
 | [FlyBody fruit fly MuJoCo model](playground/robots/turagalab__flybody/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/turagalab__flybody` |
-| [FlyCraft-v0 (fixed-wing UAV velocity vector control)](playground/robots/gongxudong__fly-craft/README.md) | simulated | R0 | fake | `openai4s lab add robots/gongxudong__fly-craft` |
+| [FlyCraft-v0 (fixed-wing UAV velocity vector control)](playground/robots/gongxudong__fly-craft/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/gongxudong__fly-craft` |
 | [FlyGym fruitfly (MuJoCo model)](playground/robots/nely-epfl__flygym/README.md) | simulated | R0 | fake | `openai4s lab add robots/nely-epfl__flygym` |
 | [Franka Emika Panda MJCF scene (mujoco_panda)](playground/robots/justagist__mujoco_panda/README.md) | simulated | R0 | fake | `openai4s lab add robots/justagist__mujoco_panda` |
 | [Franka Panda bimanual MuJoCo scene](playground/robots/vikashplus__franka_sim/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vikashplus__franka_sim` |
@@ -162,10 +162,10 @@
 | [HighwayEnv highway-v0 (farama-foundation/highwayenv)](playground/robots/farama-foundation__highwayenv/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__highwayenv` |
 | [HimLoco Unitree Go2 velocity (Isaac Lab simulation)](playground/robots/isaaczh__himloco_lab/README.md) | simulated | R0 | fake | `openai4s lab add robots/isaaczh__himloco_lab` |
 | [HoME Home-v0 household simulator](playground/robots/ml-lab__home-platform/README.md) | simulated | R0 | fake | `openai4s lab add robots/ml-lab__home-platform` |
-| [homestri-ur5e-rl BaseRobot-v0 (MuJoCo simulation)](playground/robots/ian-chuang__homestri-ur5e-rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/ian-chuang__homestri-ur5e-rl` |
+| [homestri-ur5e-rl BaseRobot-v0 (MuJoCo simulation)](playground/robots/ian-chuang__homestri-ur5e-rl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ian-chuang__homestri-ur5e-rl` |
 | [House3D RoomNav (discrete actions)](playground/robots/facebookresearch__house3d/README.md) | simulated | R0 | fake | `openai4s lab add robots/facebookresearch__house3d` |
 | [Humanoid AMP (Isaac Lab DirectRLEnv, dance task)](playground/robots/linden713__humanoid_amp/README.md) | simulated | R0 | fake | `openai4s lab add robots/linden713__humanoid_amp` |
-| [HumanoidBench H1 stand (h1-stand-v0)](playground/robots/carlosferrazza__humanoid-bench/README.md) | simulated | R0 | fake | `openai4s lab add robots/carlosferrazza__humanoid-bench` |
+| [HumanoidBench H1 stand (h1-stand-v0)](playground/robots/carlosferrazza__humanoid-bench/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/carlosferrazza__humanoid-bench` |
 | [HumanoidGen blocks_stack_easy (ManiSkill table task)](playground/robots/telehuman__humanoidgen/README.md) | simulated | R0 | fake | `openai4s lab add robots/telehuman__humanoidgen` |
 | [HumanoidToolBench G1BallMove-L0-S (MuJoCo G1 tool-use simulation)](playground/robots/snu-pi__humanoidtoolbench/README.md) | simulated | R0 | fake | `openai4s lab add robots/snu-pi__humanoidtoolbench` |
 | [ICRA RoboMaster AI Challenge simulator](playground/robots/yizhengzhang1__robomaster-simulator/README.md) | simulated | R2 | fake | `openai4s lab add robots/yizhengzhang1__robomaster-simulator` |
@@ -180,7 +180,7 @@
 | [Isaac Lab-Arena (Isaac Lab manager-based Gymnasium environment)](playground/robots/isaac-sim__isaaclab-arena/README.md) | simulated | R0 | fake | `openai4s lab add robots/isaac-sim__isaaclab-arena` |
 | [Itomori Navigation2D UAV environment](playground/robots/gustavo-moura__itomori/README.md) | simulated | R0 | fake | `openai4s lab add robots/gustavo-moura__itomori` |
 | [JEPLO Unitree Go2 locomotion (Isaac Lab)](playground/robots/asig-x__jeplo/README.md) | simulated | R0 | fake | `openai4s lab add robots/asig-x__jeplo` |
-| [Jiminy CartPole (gym_jiminy)](playground/robots/duburcqa__jiminy/README.md) | simulated | R0 | fake | `openai4s lab add robots/duburcqa__jiminy` |
+| [Jiminy CartPole (gym_jiminy)](playground/robots/duburcqa__jiminy/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/duburcqa__jiminy` |
 | [JSBGym Cessna 172 heading-control environment (FlightGear disabled)](playground/robots/sryu1__jsbgym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/sryu1__jsbgym` |
 | [JVRC1 humanoid (MuJoCo)](playground/robots/isri-aist__jvrc_mj_description/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/isri-aist__jvrc_mj_description` |
 | [JVRC1 humanoid scene (MuJoCo world)](playground/robots/rohanpsingh__learninghumanoidwalking/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/rohanpsingh__learninghumanoidwalking` |
@@ -213,9 +213,9 @@
 | [ManipArena-Sim (Isaac Lab / IsaacLab-Arena bimanual simulation)](playground/robots/maniparena__maniparena-sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/maniparena__maniparena-sim` |
 | [manipulator-learning Panda Play insert tray (PyBullet simulation)](playground/robots/utiasstars__manipulator-learning/README.md) | simulated | R1 | fake | `openai4s lab add robots/utiasstars__manipulator-learning` |
 | [manipulator-mujoco Aubo i5 + AG95 (Gymnasium)](playground/robots/ian-chuang__manipulator-mujoco/README.md) | simulated | R1 | fake | `openai4s lab add robots/ian-chuang__manipulator-mujoco` |
-| [ManiSkill ArrayCan-v1 (can arraying)](playground/robots/chanjin926__prompt2pose/README.md) | simulated | R0 | fake | `openai4s lab add robots/chanjin926__prompt2pose` |
+| [ManiSkill ArrayCan-v1 (can arraying)](playground/robots/chanjin926__prompt2pose/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/chanjin926__prompt2pose` |
 | [ManiSkill legacy OpenCabinetDoor-v0 (simulated)](playground/robots/haosulab__maniskill-legacy/README.md) | simulated | R0 | fake | `openai4s lab add robots/haosulab__maniskill-legacy` |
-| [ManiSkill TriFingerRotateCubeLevel0-v1 (simulated)](playground/robots/mani-skill__maniskill/README.md) | simulated | R0 | fake | `openai4s lab add robots/mani-skill__maniskill` |
+| [ManiSkill TriFingerRotateCubeLevel0-v1 (simulated)](playground/robots/mani-skill__maniskill/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mani-skill__maniskill` |
 | [ManiSkill-ViTac 2024 peg insertion (Gymnasium)](playground/robots/callmeray__maniskill-vitac2024/README.md) | simulated | R0 | fake | `openai4s lab add robots/callmeray__maniskill-vitac2024` |
 | [ManiSkill-ViTac 2025 Track 1 peg insertion (tactile-vision simulation)](playground/robots/chuanyune__maniskill-vitac2025/README.md) | simulated | R0 | fake | `openai4s lab add robots/chuanyune__maniskill-vitac2025` |
 | [mano_pybullet HandLiftEnv-v1 (PyBullet MANO hand lifting an object)](playground/robots/ikalevatykh__mano_pybullet/README.md) | simulated | R0 | fake | `openai4s lab add robots/ikalevatykh__mano_pybullet` |
@@ -252,7 +252,7 @@
 | [multipanda_ros2 dual Panda MuJoCo scene](playground/robots/tenfoldpaper__multipanda_ros2/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/tenfoldpaper__multipanda_ros2` |
 | [Multiworld GoalGridworld-v0 (10 x 10 goal grid)](playground/robots/vitchyr__multiworld/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vitchyr__multiworld` |
 | [MuscleMimic MyoBimanualArm (MuJoCo model)](playground/robots/amathislab__musclemimic_models/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/amathislab__musclemimic_models` |
-| [MuscleMimic MyoFullBody (MuJoCo muscle-actuated humanoid)](playground/robots/amathislab__musclemimic/README.md) | simulated | R0 | fake | `openai4s lab add robots/amathislab__musclemimic` |
+| [MuscleMimic MyoFullBody (MuJoCo muscle-actuated humanoid)](playground/robots/amathislab__musclemimic/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/amathislab__musclemimic` |
 | [MyoSuite Baoding balls (myoChallengeBaodingP1-v1)](playground/robots/myohub__myosuite/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/myohub__myosuite` |
 | [nav-gym NavGym-v0 navigation simulator](playground/robots/leekwoon__nav-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/leekwoon__nav-gym` |
 | [nav-suite depth navigation (Anymal D, Isaac Lab)](playground/robots/leggedrobotics__nav-suite/README.md) | simulated | R0 | fake | `openai4s lab add robots/leggedrobotics__nav-suite` |
@@ -270,7 +270,7 @@
 | [Open Duck Mini V2 (MuJoCo rough terrain, backlash)](playground/robots/apirrone__open_duck_playground/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/apirrone__open_duck_playground` |
 | [OpenAI gym-compete run-to-goal-ants-v0 (two ants)](playground/robots/openai__multiagent-competition/README.md) | simulated | R0 | fake | `openai4s lab add robots/openai__multiagent-competition` |
 | [OpenAI Multi-Agent Emergence Environments Base (MuJoCo)](playground/robots/openai__multi-agent-emergence-environments/README.md) | simulated | R0 | fake | `openai4s lab add robots/openai__multi-agent-emergence-environments` |
-| [OpenAI Multi-Agent Particle Environment (simple world)](playground/robots/openai__multiagent-particle-envs/README.md) | simulated | R0 | fake | `openai4s lab add robots/openai__multiagent-particle-envs` |
+| [OpenAI Multi-Agent Particle Environment (simple world)](playground/robots/openai__multiagent-particle-envs/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/openai__multiagent-particle-envs` |
 | [OpenAI Robogym ShadowHand (MuJoCo model)](playground/robots/openai__robogym/README.md) | simulated | R0 | fake | `openai4s lab add robots/openai__robogym` |
 | [OpenAI RoboSumo Ant-vs-Ant (two-agent MuJoCo sumo)](playground/robots/openai__robosumo/README.md) | simulated | R0 | fake | `openai4s lab add robots/openai__robosumo` |
 | [OpenArm PickCube-v1 (ManiSkill/SAPIEN)](playground/robots/enactic__openarm_maniskill_simulation/README.md) | simulated | R0 | fake | `openai4s lab add robots/enactic__openarm_maniskill_simulation` |
@@ -291,7 +291,7 @@
 | [Pointfoot blind flat locomotion task (Isaac Lab / Isaac Sim)](playground/robots/andy-xiong6__bipedal_locomotion_isaaclab/README.md) | simulated | R0 | fake | `openai4s lab add robots/andy-xiong6__bipedal_locomotion_isaaclab` |
 | [PokeGym Pokemon Red (Gymnasium environment)](playground/robots/pufferai__pokegym/README.md) | simulated | R0 | fake | `openai4s lab add robots/pufferai__pokegym` |
 | [Project AirSim drone-landing environment](playground/robots/iamaisim__projectairsim/README.md) | simulated | R0 | fake | `openai4s lab add robots/iamaisim__projectairsim` |
-| [PyBullet Gymperium inverted pendulum (InvertedPendulumPyBulletEnv-v0)](playground/robots/benelot__pybullet-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/benelot__pybullet-gym` |
+| [PyBullet Gymperium inverted pendulum (InvertedPendulumPyBulletEnv-v0)](playground/robots/benelot__pybullet-gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/benelot__pybullet-gym` |
 | [PyBullet iCubReach-v0 (iCub reach simulation)](playground/robots/hsp-iit__pybullet-robot-envs/README.md) | simulated | R0 | fake | `openai4s lab add robots/hsp-iit__pybullet-robot-envs` |
 | [PyBullet UR5 peg-in-hole Gymnasium environment](playground/robots/leesweqq__drl_peg-in-hole_ur5/README.md) | simulated | R0 | fake | `openai4s lab add robots/leesweqq__drl_peg-in-hole_ur5` |
 | [Pybullet-Gym-Drone DroneNavigation-v0](playground/robots/hyqshr__pybullet-gym-drones/README.md) | simulated | R0 | fake | `openai4s lab add robots/hyqshr__pybullet-gym-drones` |
@@ -343,13 +343,13 @@
 | [robust-gymnasium CartPole-v1 (classic control)](playground/robots/sail-research-lab__robust-gymnasium/README.md) | simulated | R0 | fake | `openai4s lab add robots/sail-research-lab__robust-gymnasium` |
 | [ROS Gazebo Gym PandaReach-v1 (Franka Panda reach, simulated)](playground/robots/rickstaa__ros-gazebo-gym/README.md) | simulated | R2 | fake | `openai4s lab add robots/rickstaa__ros-gazebo-gym` |
 | [ros_autonomous_slam TurtleBot3 exploration stack](playground/robots/fazildgr8__ros_autonomous_slam/README.md) | simulated | R0 | fake | `openai4s lab add robots/fazildgr8__ros_autonomous_slam` |
-| [Rotary inverted pendulum (MuJoCo Gymnasium environment)](playground/robots/ferrolho__rotary-inverted-pendulum/README.md) | simulated | R0 | fake | `openai4s lab add robots/ferrolho__rotary-inverted-pendulum` |
+| [Rotary inverted pendulum (MuJoCo Gymnasium environment)](playground/robots/ferrolho__rotary-inverted-pendulum/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ferrolho__rotary-inverted-pendulum` |
 | [RotorPy Quadrotor-v0 (multirotor reinforcement-learning environment)](playground/robots/spencerfolk__rotorpy/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/spencerfolk__rotorpy` |
 | [RotorS Gazebo MAV simulator](playground/robots/ethz-asl__rotors_simulator/README.md) | simulated | R0 | fake | `openai4s lab add robots/ethz-asl__rotors_simulator` |
 | [rr-learning CausalWorld TriFinger benchmark (PyBullet)](playground/robots/rr-learning__causalworld/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/rr-learning__causalworld` |
 | [RWARE tiny warehouse with one agent](playground/robotic-warehouse/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/semitable__robotic-warehouse` |
 | [Safe Multi-Agent Robosuite Baxter bimanual arm (MuJoCo model)](playground/robots/chauncygu__safe-multi-agent-robosuite/README.md) | simulated | R0 | fake | `openai4s lab add robots/chauncygu__safe-multi-agent-robosuite` |
-| [Safe-Control-Gym CartPole (PyBullet)](playground/robots/learnsyslab__safe-control-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/learnsyslab__safe-control-gym` |
+| [Safe-Control-Gym CartPole (PyBullet)](playground/robots/learnsyslab__safe-control-gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/learnsyslab__safe-control-gym` |
 | [Safety Gym car robot (MuJoCo)](playground/robots/openai__safety-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/openai__safety-gym` |
 | [Safety-Gymnasium Point Goal1 (Gymnasium view)](playground/robots/pku-alignment__safety-gymnasium/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/pku-alignment__safety-gymnasium` |
 | [Semantic Digital Twin panda single-cube scene (MuJoCo)](playground/robots/cram2__semantic_digital_twin/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/cram2__semantic_digital_twin` |
@@ -382,12 +382,12 @@
 | [SUMO-RL traffic signal control (single intersection, simulated)](playground/robots/lucasalegre__sumo-rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/lucasalegre__sumo-rl` |
 | [Sunblaze CartPole-v0 (deterministic classic control)](playground/robots/sunblaze-ucb__rl-generalization/README.md) | simulated | R0 | fake | `openai4s lab add robots/sunblaze-ucb__rl-generalization` |
 | [Surreal Robotics Suite DoorOpen environment](playground/robots/stanfordvl__lasersuite/README.md) | simulated | R0 | fake | `openai4s lab add robots/stanfordvl__lasersuite` |
-| [SurRoL ECMReach-v0 (laparoscopic ECM reach)](playground/robots/vcl-hnu__surgvla/README.md) | simulated | R0 | fake | `openai4s lab add robots/vcl-hnu__surgvla` |
+| [SurRoL ECMReach-v0 (laparoscopic ECM reach)](playground/robots/vcl-hnu__surgvla/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vcl-hnu__surgvla` |
 | [SustainCluster TaskSchedulingEnv (geo-distributed datacenter scheduling benchmark)](playground/robots/hewlettpackard__sustain-cluster/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/hewlettpackard__sustain-cluster` |
 | [SustainDC data-center control benchmark](playground/robots/hewlettpackard__dc-rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/hewlettpackard__dc-rl` |
 | [swarm_sync_sim lock-step simulation clock](playground/robots/shupx__swarm_sync_sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/shupx__swarm_sync_sim` |
 | [TacEx Ball Rolling (Isaac Lab privileged task)](playground/robots/dh-ng__tacex/README.md) | simulated | R0 | fake | `openai4s lab add robots/dh-ng__tacex` |
-| [Tactile Simulation TactilePush-v1 (tactile pushing)](playground/robots/eanswer__tactilesimulation/README.md) | simulated | R0 | fake | `openai4s lab add robots/eanswer__tactilesimulation` |
+| [Tactile Simulation TactilePush-v1 (tactile pushing)](playground/robots/eanswer__tactilesimulation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/eanswer__tactilesimulation` |
 | [tactile_gym edge_follow-v0 (PyBullet simulation)](playground/robots/ac-93__tactile_gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ac-93__tactile_gym` |
 | [TAVIS humanoid-torso active-vision benchmark (Isaac Lab-Arena)](playground/robots/spiglerg__tavis/README.md) | simulated | R0 | fake | `openai4s lab add robots/spiglerg__tavis` |
 | [TDW-MAT transport_challenge_MA (ThreeDWorld multi-agent transport)](playground/robots/umass-foundation-model__co-llm-agents/README.md) | simulated | R0 | fake | `openai4s lab add robots/umass-foundation-model__co-llm-agents` |
@@ -429,7 +429,7 @@
 | [UR5 unscrewing Gym environment over ROS/Gazebo](playground/robots/geonhee-lee__ur5_ros_gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/geonhee-lee__ur5_ros_gym` |
 | [UR5 with Robotiq 85 gripper (MuJoCo scene)](playground/robots/cxy1997__robotiq-ur5/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/cxy1997__robotiq-ur5` |
 | [UR5/RG2 Reach (Ignition Gazebo simulation)](playground/robots/edvardsz__ur5_gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/edvardsz__ur5_gym` |
-| [UR5e reach Gymnasium environment](playground/robots/darshmenon__ur3_ros2_pick_and_place/README.md) | simulated | R0 | fake | `openai4s lab add robots/darshmenon__ur3_ros2_pick_and_place` |
+| [UR5e reach Gymnasium environment](playground/robots/darshmenon__ur3_ros2_pick_and_place/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/darshmenon__ur3_ros2_pick_and_place` |
 | [URSim underwater-vehicle simulator](playground/robots/srmauvsoftware__ursim/README.md) | simulated | R0 | fake | `openai4s lab add robots/srmauvsoftware__ursim` |
 | [USV_SIM_LSA differential USV simulator](playground/robots/disaster-robotics-proalertas__usv_sim_lsa/README.md) | simulated | R2 | fake | `openai4s lab add robots/disaster-robotics-proalertas__usv_sim_lsa` |
 | [UUV Simulator underwater current environment](playground/robots/uuvsimulator__uuv_simulator/README.md) | simulated | R1 | fake | `openai4s lab add robots/uuvsimulator__uuv_simulator` |
