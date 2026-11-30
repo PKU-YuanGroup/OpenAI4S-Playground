@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 176 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 177 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -438,7 +438,7 @@
 | [VIMA-Bench multimodal robot manipulation benchmark (PyBullet)](playground/robots/vimalabs__vimabench/README.md) | simulated | R0 | fake | `openai4s lab add robots/vimalabs__vimabench` |
 | [Virtual RobotX (VRX) simulation environment](playground/robots/osrf__vrx/README.md) | simulated | R2 | fake | `openai4s lab add robots/osrf__vrx` |
 | [VisFly NavigationEnv (Habitat-Sim quadrotor navigation)](playground/robots/sjtu-visys-team__visfly/README.md) | simulated | R0 | fake | `openai4s lab add robots/sjtu-visys-team__visfly` |
-| [ViZDoom Basic (Gymnasium)](playground/robots/farama-foundation__vizdoom/README.md) | simulated | R0 | fake | `openai4s lab add robots/farama-foundation__vizdoom` |
+| [ViZDoom Basic (Gymnasium)](playground/robots/farama-foundation__vizdoom/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__vizdoom` |
 | [VLABench xArm7 (MuJoCo scene)](playground/robots/openmoss__vlabench/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/openmoss__vlabench` |
 | [VLMbench DropPenColor (Gymnasium state mode)](playground/robots/eric-ai-lab__vlmbench/README.md) | simulated | R0 | fake | `openai4s lab add robots/eric-ai-lab__vlmbench` |
 | [VMAS balance scenario behind the Gymnasium wrapper](playground/robots/proroklab__vectorizedmultiagentsimulator/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/proroklab__vectorizedmultiagentsimulator` |
