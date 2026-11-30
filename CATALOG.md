@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 185 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 187 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -137,7 +137,7 @@
 | [gym-ignition CartPoleDiscreteBalancing-Gazebo-v0](playground/robots/robotology-legacy__gym-ignition/README.md) | simulated | R0 | fake | `openai4s lab add robots/robotology-legacy__gym-ignition` |
 | [gym-marl-reconnaissance ReconArena (recon-arena-v0)](playground/robots/jacopopan__gym-marl-reconnaissance/README.md) | simulated | R0 | fake | `openai4s lab add robots/jacopopan__gym-marl-reconnaissance` |
 | [gym-maze maze-v0 (5x5 sample maze)](playground/robots/mattchantk__gym-maze/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mattchantk__gym-maze` |
-| [gym-muller_brown discrete Muller-Brown potential](playground/gym-muller_brown/README.md) | simulated | R0 | fake | `openai4s lab add labs/jjgoings__gym-muller_brown` |
+| [gym-muller_brown discrete Muller-Brown potential](playground/gym-muller_brown/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add labs/jjgoings__gym-muller_brown` |
 | [gym-navigation NavigationTrack-v0 (2-D navigation simulation)](playground/robots/nickgeramanis__gym-navigation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nickgeramanis__gym-navigation` |
 | [gym-panda PandaEnv (PyBullet grasping)](playground/robots/mahyaret__gym-panda/README.md) | simulated | R0 | fake | `openai4s lab add robots/mahyaret__gym-panda` |
 | [gym-panda-reach panda-reach-v0 (PyBullet)](playground/robots/mcarfagno__gym-panda-reach/README.md) | simulated | R0 | fake | `openai4s lab add robots/mcarfagno__gym-panda-reach` |
@@ -236,7 +236,7 @@
 | [MMK2 mobile manipulator floor scene (MuJoCo)](playground/robots/tatp-233__discoverse/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/tatp-233__discoverse` |
 | [MO-Gymnasium FishWood (fishwood-v0)](playground/robots/farama-foundation__mo-gymnasium/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__mo-gymnasium` |
 | [MoDeSuite MoDe-Spot-Bend-v0 (simulated Spot mobile manipulator)](playground/robots/carolzyy__modesuite/README.md) | simulated | R0 | fake | `openai4s lab add robots/carolzyy__modesuite` |
-| [molecule-v0 molecular editing environment](playground/labs/kagisokgwahla__capstone-molecule-environment/README.md) | simulated | R0 | fake | `openai4s lab add labs/kagisokgwahla__capstone-molecule-environment` |
+| [molecule-v0 molecular editing environment](playground/labs/kagisokgwahla__capstone-molecule-environment/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add labs/kagisokgwahla__capstone-molecule-environment` |
 | [MolmoSpaces GymEnv (Franka pick, simulated)](playground/robots/allenai__molmospaces/README.md) | simulated | R0 | fake | `openai4s lab add robots/allenai__molmospaces` |
 | [MRS FlightForge simulator endpoint](playground/robots/ctu-mrs__mrs_uav_flightforge_simulator/README.md) | simulated | R0 | fake | `openai4s lab add robots/ctu-mrs__mrs_uav_flightforge_simulator` |
 | [muarm Franka Panda pick-and-place (MuJoCo)](playground/robots/zihanwang0422__muarm/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/zihanwang0422__muarm` |
