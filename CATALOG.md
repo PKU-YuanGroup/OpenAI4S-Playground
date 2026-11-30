@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 184 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 185 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -323,7 +323,7 @@
 | [RoboEval LiftPotPosition (MuJoCo bimanual manipulation)](playground/robots/robo-eval__roboeval/README.md) | simulated | R0 | fake | `openai4s lab add robots/robo-eval__roboeval` |
 | [RoboHive FrankaReachFixed-v0 (MuJoCo manipulation environment)](playground/robots/vikashplus__robohive/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vikashplus__robohive` |
 | [RoboLab BananaInBowlTask (Isaac Lab)](playground/robots/nvlabs__robolab/README.md) | simulated | R0 | fake | `openai4s lab add robots/nvlabs__robolab` |
-| [RoboManipBaselines MuJoCo UR5e cable passing](playground/robots/isri-aist__robomanipbaselines/README.md) | simulated | R0 | fake | `openai4s lab add robots/isri-aist__robomanipbaselines` |
+| [RoboManipBaselines MuJoCo UR5e cable passing](playground/robots/isri-aist__robomanipbaselines/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/isri-aist__robomanipbaselines` |
 | [RoboMimic Deploy Unitree G1 29-DoF (MuJoCo scene)](playground/robots/ccrprepo__robomimic_deploy/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ccrprepo__robomimic_deploy` |
 | [robopal DianaMed arm world](playground/robots/nonejou072__robopal/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nonejou072__robopal` |
 | [RoboPianist: two Shadow Hands at a simulated piano](playground/robots/google-research__robopianist/README.md) | simulated | R0 | fake | `openai4s lab add robots/google-research__robopianist` |
