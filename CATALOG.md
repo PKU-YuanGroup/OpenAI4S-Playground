@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 177 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 184 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -30,7 +30,7 @@
 | [asteriscrack BipedRobot MuJoCo V2 (MujocoV2-v0)](playground/robots/asteriscrack__bipedrobot/README.md) | simulated | R0 | fake | `openai4s lab add robots/asteriscrack__bipedrobot` |
 | [AutoBio DexHand021 right hand (MuJoCo model)](playground/labs/autobio-bench__autobio/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add labs/autobio-bench__autobio` |
 | [AUVTracking_v0 (HoloOcean AUV target tracking)](playground/robots/ice-mao__rl_auv_tracking/README.md) | simulated | R0 | fake | `openai4s lab add robots/ice-mao__rl_auv_tracking` |
-| [AV-ALOHA gym_guided_vision InsertPeg (3 arms)](playground/robots/soltanilara__av-aloha/README.md) | simulated | R0 | fake | `openai4s lab add robots/soltanilara__av-aloha` |
+| [AV-ALOHA gym_guided_vision InsertPeg (3 arms)](playground/robots/soltanilara__av-aloha/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/soltanilara__av-aloha` |
 | [BallBalanceEnv MuJoCo model (ball balancing)](playground/robots/denisgriaznov__custommujocoenviromentforrl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/denisgriaznov__custommujocoenviromentforrl` |
 | [BARK-ML highway-v0 (continuous highway driving)](playground/robots/bark-simulator__bark-ml/README.md) | simulated | R0 | fake | `openai4s lab add robots/bark-simulator__bark-ml` |
 | [bcr_bot MuJoCo small-warehouse simulation](playground/robots/blackcoffeerobotics__bcr_bot/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/blackcoffeerobotics__bcr_bot` |
@@ -48,7 +48,7 @@
 | [BrickSim state-based Lego assemble-brick environment (Isaac Lab)](playground/robots/intelligent-control-lab__bricksim/README.md) | simulated | R0 | fake | `openai4s lab add robots/intelligent-control-lab__bricksim` |
 | [bsk_rl SatelliteTasking-v1 (satellite tasking simulation)](playground/robots/avslab__bsk_rl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/avslab__bsk_rl` |
 | [Building Energy Storage Simulation (battery, solar and price-varying grid)](playground/robots/tobirohrer__building-energy-storage-simulation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/tobirohrer__building-energy-storage-simulation` |
-| [CALVIN PlayTableSimEnv (PyBullet table-top environment)](playground/robots/mees__calvin_env/README.md) | simulated | R0 | fake | `openai4s lab add robots/mees__calvin_env` |
+| [CALVIN PlayTableSimEnv (PyBullet table-top environment)](playground/robots/mees__calvin_env/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mees__calvin_env` |
 | [Care-O-bot Gazebo simulation scene](playground/robots/ipa320__cob_simulation/README.md) | simulated | R0 | fake | `openai4s lab add robots/ipa320__cob_simulation` |
 | [CARLA GymDrive (carla-rl-gym-v0)](playground/robots/angelomorgado__carla-gymdrive/README.md) | simulated | R0 | fake | `openai4s lab add robots/angelomorgado__carla-gymdrive` |
 | [Cassie MuJoCo simulation](playground/robots/osudrl__cassie-mujoco-sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/osudrl__cassie-mujoco-sim` |
@@ -108,7 +108,7 @@
 | [FluidLab Circulation-v0 (indoor air circulation)](playground/robots/zhouxian__fluidlab/README.md) | simulated | R0 | fake | `openai4s lab add robots/zhouxian__fluidlab` |
 | [FlyBody fruit fly MuJoCo model](playground/robots/turagalab__flybody/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/turagalab__flybody` |
 | [FlyCraft-v0 (fixed-wing UAV velocity vector control)](playground/robots/gongxudong__fly-craft/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/gongxudong__fly-craft` |
-| [FlyGym fruitfly (MuJoCo model)](playground/robots/nely-epfl__flygym/README.md) | simulated | R0 | fake | `openai4s lab add robots/nely-epfl__flygym` |
+| [FlyGym fruitfly (MuJoCo model)](playground/robots/nely-epfl__flygym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nely-epfl__flygym` |
 | [Franka Emika Panda MJCF scene (mujoco_panda)](playground/robots/justagist__mujoco_panda/README.md) | simulated | R0 | fake | `openai4s lab add robots/justagist__mujoco_panda` |
 | [Franka Panda bimanual MuJoCo scene](playground/robots/vikashplus__franka_sim/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vikashplus__franka_sim` |
 | [Franka Panda pick-and-place scene (panda_mujoco_gym)](playground/robots/zichunxx__panda_mujoco_gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/zichunxx__panda_mujoco_gym` |
@@ -200,8 +200,8 @@
 | [LeRobot humanoid bipedal platform (MuJoCo simulation)](playground/robots/huggingface__lerobot-humanoid/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/huggingface__lerobot-humanoid` |
 | [LeRobot MuJoCo tutorial OMY robot scene](playground/robots/jeongeun980906__lerobot-mujoco-tutorial/README.md) | simulated | R0 | fake | `openai4s lab add robots/jeongeun980906__lerobot-mujoco-tutorial` |
 | [LeRobot SO-101 teleoperation in Isaac Lab: Rock-A-Stack Simple](playground/robots/liorbenhorin__lerobot_so101_teleop/README.md) | simulated | R0 | fake | `openai4s lab add robots/liorbenhorin__lerobot_so101_teleop` |
-| [LIBERO coffee-table manipulation environment](playground/robots/huggingface__lerobot-libero/README.md) | simulated | R0 | fake | `openai4s lab add robots/huggingface__lerobot-libero` |
-| [LIBERO OffScreenRenderEnv tabletop manipulation](playground/robots/lifelong-robot-learning__libero/README.md) | simulated | R0 | fake | `openai4s lab add robots/lifelong-robot-learning__libero` |
+| [LIBERO coffee-table manipulation environment](playground/robots/huggingface__lerobot-libero/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/huggingface__lerobot-libero` |
+| [LIBERO OffScreenRenderEnv tabletop manipulation](playground/robots/lifelong-robot-learning__libero/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/lifelong-robot-learning__libero` |
 | [LimX HU_D03 humanoid (MuJoCo simulation)](playground/robots/limxdynamics__humanoid-mujoco-sim/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/limxdynamics__humanoid-mujoco-sim` |
 | [LimX HU_D03 humanoid description (MuJoCo)](playground/robots/limxdynamics__humanoid-description/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/limxdynamics__humanoid-description` |
 | [LocoMuJoCo LocoMujoco (Atlas humanoid)](playground/robots/robfiras__loco-mujoco/README.md) | simulated | R0 | fake | `openai4s lab add robots/robfiras__loco-mujoco` |
@@ -212,7 +212,7 @@
 | [MAMuJoCo coupled half-cheetah world (MuJoCo)](playground/robots/schroederdewitt__multiagent_mujoco/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/schroederdewitt__multiagent_mujoco` |
 | [ManipArena-Sim (Isaac Lab / IsaacLab-Arena bimanual simulation)](playground/robots/maniparena__maniparena-sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/maniparena__maniparena-sim` |
 | [manipulator-learning Panda Play insert tray (PyBullet simulation)](playground/robots/utiasstars__manipulator-learning/README.md) | simulated | R1 | fake | `openai4s lab add robots/utiasstars__manipulator-learning` |
-| [manipulator-mujoco Aubo i5 + AG95 (Gymnasium)](playground/robots/ian-chuang__manipulator-mujoco/README.md) | simulated | R1 | fake | `openai4s lab add robots/ian-chuang__manipulator-mujoco` |
+| [manipulator-mujoco Aubo i5 + AG95 (Gymnasium)](playground/robots/ian-chuang__manipulator-mujoco/README.md) | simulated | R1 | fake, real simulator | `openai4s lab add robots/ian-chuang__manipulator-mujoco` |
 | [ManiSkill ArrayCan-v1 (can arraying)](playground/robots/chanjin926__prompt2pose/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/chanjin926__prompt2pose` |
 | [ManiSkill legacy OpenCabinetDoor-v0 (simulated)](playground/robots/haosulab__maniskill-legacy/README.md) | simulated | R0 | fake | `openai4s lab add robots/haosulab__maniskill-legacy` |
 | [ManiSkill TriFingerRotateCubeLevel0-v1 (simulated)](playground/robots/mani-skill__maniskill/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mani-skill__maniskill` |
@@ -305,7 +305,7 @@
 | [RacingBotEnv-v0 (ROS 2 Gazebo racing simulation)](playground/robots/saqib736__ros2-reinforcement-learning/README.md) | simulated | R2 | fake | `openai4s lab add robots/saqib736__ros2-reinforcement-learning` |
 | [Ravens PyBullet manipulation environment](playground/robots/google-research__ravens/README.md) | simulated | R0 | fake | `openai4s lab add robots/google-research__ravens` |
 | [Ravens Visual Foresight (PyBullet rearrangement benchmark)](playground/robots/chirikjianlab__ravens_visual_foresight/README.md) | simulated | R0 | fake | `openai4s lab add robots/chirikjianlab__ravens_visual_foresight` |
-| [REALRobot2020 Kuka iiwa tabletop (PyBullet simulation)](playground/robots/aicrowd__real_robots/README.md) | simulated | R0 | fake | `openai4s lab add robots/aicrowd__real_robots` |
+| [REALRobot2020 Kuka iiwa tabletop (PyBullet simulation)](playground/robots/aicrowd__real_robots/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/aicrowd__real_robots` |
 | [Rex-gym RexWalk-v0 (quadruped walk simulation)](playground/robots/nicrusso7__rex-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/nicrusso7__rex-gym` |
 | [rl-arch-assembly StackingTask (simulated UR10 placing)](playground/robots/b4be1__rl-arch-assembly/README.md) | simulated | R1 | fake | `openai4s lab add robots/b4be1__rl-arch-assembly` |
 | [rl_rvo_nav multi-robot navigation (mrnav-v1)](playground/robots/hanruihua__rl_rvo_nav/README.md) | simulated | R0 | fake | `openai4s lab add robots/hanruihua__rl_rvo_nav` |
