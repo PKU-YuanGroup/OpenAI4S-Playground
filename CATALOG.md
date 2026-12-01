@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 202 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 204 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -375,11 +375,11 @@
 | [SPDR Bot quadruped direct task (Isaac Lab)](playground/robots/indystrycc__spdrbot/README.md) | simulated | R0 | fake | `openai4s lab add robots/indystrycc__spdrbot` |
 | [Squint SO-101 LiftCube (ManiSkill)](playground/robots/aalmuzairee__squint/README.md) | simulated | R0 | fake | `openai4s lab add robots/aalmuzairee__squint` |
 | [SRU visual navigation (Isaac Lab, AoW-D)](playground/robots/leggedrobotics__sru-navigation-sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/leggedrobotics__sru-navigation-sim` |
-| [Stable Retro (Gymnasium console emulation)](playground/robots/farama-foundation__stable-retro/README.md) | simulated | R0 | fake | `openai4s lab add robots/farama-foundation__stable-retro` |
+| [Stable Retro (Gymnasium console emulation)](playground/robots/farama-foundation__stable-retro/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__stable-retro` |
 | [StalkerDroneRL QuadcopterTrackingEnv (ROS 2 + Gazebo simulation)](playground/robots/lionlai1989__stalkerdronerl/README.md) | simulated | R0 | fake | `openai4s lab add robots/lionlai1989__stalkerdronerl` |
 | [Stanford Robotics Kitchen Panda (MuJoCo model)](playground/robots/openretriever__stanford-robotics-kitchen/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/openretriever__stanford-robotics-kitchen` |
 | [StrideSim ANYmal-D flat velocity tracking (Isaac Lab task)](playground/robots/auturbo__stridesim/README.md) | simulated | R0 | fake | `openai4s lab add robots/auturbo__stridesim` |
-| [SUMO-RL traffic signal control (single intersection, simulated)](playground/robots/lucasalegre__sumo-rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/lucasalegre__sumo-rl` |
+| [SUMO-RL traffic signal control (single intersection, simulated)](playground/robots/lucasalegre__sumo-rl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/lucasalegre__sumo-rl` |
 | [Sunblaze CartPole-v0 (deterministic classic control)](playground/robots/sunblaze-ucb__rl-generalization/README.md) | simulated | R0 | fake | `openai4s lab add robots/sunblaze-ucb__rl-generalization` |
 | [Surreal Robotics Suite DoorOpen environment](playground/robots/stanfordvl__lasersuite/README.md) | simulated | R0 | fake | `openai4s lab add robots/stanfordvl__lasersuite` |
 | [SurRoL ECMReach-v0 (laparoscopic ECM reach)](playground/robots/vcl-hnu__surgvla/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vcl-hnu__surgvla` |

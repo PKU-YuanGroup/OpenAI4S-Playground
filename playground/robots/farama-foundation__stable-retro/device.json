@@ -18,7 +18,8 @@
   "mode": "simulated",
   "risk": "R0",
   "backends": [
-    "fake"
+    "fake",
+    "sim"
   ],
   "validation": {
     "backend": "fake",
@@ -28,9 +29,20 @@
     {
       "backend": "fake",
       "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/amd64",
+      "python": "3.11",
+      "checked_at": "2026-12-01"
     }
   ],
   "install_openai4s": "openai4s lab add robots/farama-foundation__stable-retro",
   "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/farama-foundation__stable-retro --backend fake --port 7400",
-  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/farama-foundation__stable-retro --backend fake --mcp"
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/farama-foundation__stable-retro --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/farama-foundation__stable-retro",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/farama-foundation__stable-retro",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/farama-foundation__stable-retro --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/farama-foundation__stable-retro --backend sim"
 }
