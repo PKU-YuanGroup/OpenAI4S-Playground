@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 204 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 205 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -116,7 +116,7 @@
 | [Galaxea R1Base-v0 bimanual manipulation (Sapien)](playground/robots/opengalaxea__galaxeamanipsim/README.md) | simulated | R0 | fake | `openai4s lab add robots/opengalaxea__galaxeamanipsim` |
 | [Gazebo Gymnasium CartPole-v0](playground/robots/cursedrock17__gazebo_gymnasium/README.md) | simulated | R0 | fake | `openai4s lab add robots/cursedrock17__gazebo_gymnasium` |
 | [GDR2 Docker/ROS 2 point-mass environment](playground/robots/jacopopan__gymnasium-docker-ros2/README.md) | simulated | R0 | fake | `openai4s lab add robots/jacopopan__gymnasium-docker-ros2` |
-| [Genesis Humanoid RL (Unitree G1 walking environment)](playground/robots/jkoba0512__genesis_humanoid_rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/jkoba0512__genesis_humanoid_rl` |
+| [Genesis Humanoid RL (Unitree G1 walking environment)](playground/robots/jkoba0512__genesis_humanoid_rl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/jkoba0512__genesis_humanoid_rl` |
 | [GenesisLab Unitree G1 human velocity (flat)](playground/robots/renforce-dynamics__genesislab/README.md) | simulated | R0 | fake | `openai4s lab add robots/renforce-dynamics__genesislab` |
 | [Gibson AntNavigateEnv (PyBullet ant navigation)](playground/robots/stanfordvl__gibsonenv/README.md) | simulated | R0 | fake | `openai4s lab add robots/stanfordvl__gibsonenv` |
 | [Google Research Football (GFootball simple115)](playground/robots/google-research__football/README.md) | simulated | R0 | fake | `openai4s lab add robots/google-research__football` |
