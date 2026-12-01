@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 211 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 212 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -150,7 +150,7 @@
 | [gym-ur5: UR5 robot with Jaco hand in CoppeliaSim](playground/gym-ur5/README.md) | simulated | R0 | fake | `openai4s lab add robots/pnnayyeri__gym-ur5` |
 | [gym_av_aloha cube-transfer-v1 (MuJoCo ALOHA simulation)](playground/robots/soltanilara__gym_av_aloha/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/soltanilara__gym_av_aloha` |
 | [gym_fastsim kitchen-v1 (wheeled robot navigation)](playground/robots/kadhyo__wheeledrobotsimulations/README.md) | simulated | R0 | fake | `openai4s lab add robots/kadhyo__wheeledrobotsimulations` |
-| [gym_multirotor QuadrotorPlusHoverEnv-v0 (MuJoCo quadrotor)](playground/robots/adipandas__gym_multirotor/README.md) | simulated | R0 | fake | `openai4s lab add robots/adipandas__gym_multirotor` |
+| [gym_multirotor QuadrotorPlusHoverEnv-v0 (MuJoCo quadrotor)](playground/robots/adipandas__gym_multirotor/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/adipandas__gym_multirotor` |
 | [gym_px4 PX4 Gazebo SITL environment](playground/robots/benykoz__gym_px4/README.md) | simulated | R2 | fake | `openai4s lab add robots/benykoz__gym_px4` |
 | [GymFC gymfc_nf-step-v1 flight-control environment](playground/robots/wil3__gymfc/README.md) | simulated | R0 | fake | `openai4s lab add robots/wil3__gymfc` |
 | [Gymnasium CartPole-v1 (classic control)](playground/gymnasium/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__gymnasium` |
