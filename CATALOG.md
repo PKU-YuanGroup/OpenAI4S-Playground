@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 187 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 191 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -89,7 +89,7 @@
 | [DuoBench ball_maze (FR3 Duo bimanual manipulation)](playground/robots/robotcontrolstack__duobench/README.md) | simulated | R0 | fake | `openai4s lab add robots/robotcontrolstack__duobench` |
 | [Easy DRL Isaac Sim (random_walk, Jetbot, discrete)](playground/robots/makijanus__easy_drl_isaac_sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/makijanus__easy_drl_isaac_sim` |
 | [EBiM Benchmark Task 1 cable routing (MuJoCo)](playground/robots/ebim-benchmark__benchmark/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ebim-benchmark__benchmark` |
-| [eeUVsim U-CAT AUV simulator](playground/robots/centre-for-biorobotics__eeuvsim_gazebo/README.md) | simulated | R2 | fake | `openai4s lab add robots/centre-for-biorobotics__eeuvsim_gazebo` |
+| [eeUVsim U-CAT AUV simulator](playground/robots/centre-for-biorobotics__eeuvsim_gazebo/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/centre-for-biorobotics__eeuvsim_gazebo` |
 | [EgoVLA Humanoid-Base-v0 (Isaac Lab benchmark)](playground/robots/quincy-u__ego_humanoid_manipulation_benchmark/README.md) | simulated | R0 | fake | `openai4s lab add robots/quincy-u__ego_humanoid_manipulation_benchmark` |
 | [EngineAI ZqSA01 humanoid (MuJoCo model)](playground/robots/engineai-robotics__engineai_legged_gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/engineai-robotics__engineai_legged_gym` |
 | [ENPS-DWA social navigation simulator](playground/robots/rgnc__enps_dwa/README.md) | simulated | R0 | fake | `openai4s lab add robots/rgnc__enps_dwa` |
@@ -585,7 +585,7 @@
 | [Communication Instrument serial measurement client](playground/labs/amandavical__comunication-instrument/README.md) | hardware | R1 | fake | `openai4s lab add labs/amandavical__comunication-instrument` |
 | [DroneSimLab UE4 camera bridge](playground/robots/orig74__dronesimlab/README.md) | simulated | R0 | fake | `openai4s lab add robots/orig74__dronesimlab` |
 | [Duro Inertial GPS ROS 1 driver](playground/robots/szenergy__duro_gps_driver/README.md) | hardware | R0 | fake | `openai4s lab add robots/szenergy__duro_gps_driver` |
-| [Easys simulated camera and balloon detector](playground/robots/hrjp__easys_sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/hrjp__easys_sim` |
+| [Easys simulated camera and balloon detector](playground/robots/hrjp__easys_sim/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/hrjp__easys_sim` |
 | [Gazebo object state (gazebo_grasp)](playground/robots/jerry-liubb__gazebo_grasp/README.md) | simulated | R0 | fake | `openai4s lab add robots/jerry-liubb__gazebo_grasp` |
 | [Hakoniwa infra-sensor position publisher](playground/robots/toppers__hakoniwa-digital-twin/README.md) | simulated | R1 | fake | `openai4s lab add robots/toppers__hakoniwa-digital-twin` |
 | [IDS uEye camera (pydcu ueye.camera)](playground/labs/bernardokyotoku__pydcu/README.md) | hardware | R1 | fake | `openai4s lab add labs/bernardokyotoku__pydcu` |
@@ -604,7 +604,7 @@
 | [Princeton Instruments PICam camera (ScopeFoundryHW.picam)](playground/labs/scopefoundry__hw_picam/README.md) | hardware | R1 | fake | `openai4s lab add labs/scopefoundry__hw_picam` |
 | [Raspberry Pi Camera (raspicam2)](playground/robots/christianrauch__raspicam2_node/README.md) | hardware | R0 | fake | `openai4s lab add robots/christianrauch__raspicam2_node` |
 | [Raspberry Pi camera JPEG stream (ros2_raspicam_node)](playground/robots/misterblue__ros2_raspicam_node/README.md) | hardware | R0 | fake | `openai4s lab add robots/misterblue__ros2_raspicam_node` |
-| [rbot simulated 2-D LiDAR](playground/robots/rlxai__rbot/README.md) | simulated | R0 | fake | `openai4s lab add robots/rlxai__rbot` |
+| [rbot simulated 2-D LiDAR](playground/robots/rlxai__rbot/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/rlxai__rbot` |
 | [RealSense ROS 2 camera](playground/robots/realsenseai__realsense-ros/README.md) | hardware | R0 | fake | `openai4s lab add robots/realsenseai__realsense-ros` |
 | [RoboCam 3.1 camera (robocam.camera:Camera)](playground/labs/e-lab-sfsu__robocam3.1/README.md) | hardware | R1 | fake | `openai4s lab add labs/e-lab-sfsu__robocam3.1` |
 | [ROS 2 USB camera images and calibration](playground/robots/klintan__ros2_usb_camera/README.md) | hardware | R0 | fake | `openai4s lab add robots/klintan__ros2_usb_camera` |
@@ -787,7 +787,7 @@
 | --- | --- | --- | --- | --- |
 | [ADAMSim ADAM mobile base](playground/robots/mobile-robots-group-uc3m__adamsim/README.md) | simulated | R2 | fake | `openai4s lab add robots/mobile-robots-group-uc3m__adamsim` |
 | [Astrobee free-flyer (ROS 1)](playground/robots/nasa__astrobee/README.md) | simulated | R2 | fake | `openai4s lab add robots/nasa__astrobee` |
-| [AuNa Gazebo Ackermann race car](playground/robots/harunteper__auna/README.md) | simulated | R2 | fake | `openai4s lab add robots/harunteper__auna` |
+| [AuNa Gazebo Ackermann race car](playground/robots/harunteper__auna/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/harunteper__auna` |
 | [AVIS Engine car (avisengine.Car)](playground/robots/avisengine__avis-engine-python-api/README.md) | simulated | R1 | fake | `openai4s lab add robots/avisengine__avis-engine-python-api` |
 | [Boston Dynamics Spot (bosdyn.client.robot.Robot)](playground/robots/boston-dynamics__spot-sdk/README.md) | hardware | R2 | fake | `openai4s lab add robots/boston-dynamics__spot-sdk` |
 | [Crazyflie 2.x (CrazyFlyt DroneController)](playground/robots/jjshoots__crazyflyt/README.md) | hardware | R2 | fake | `openai4s lab add robots/jjshoots__crazyflyt` |
