@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 205 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 209 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -231,7 +231,7 @@
 | [MIKASA-Robo BunchOfColors3-v0 (memory manipulation simulation)](playground/robots/cognitiveaisystems__mikasa-robo/README.md) | simulated | R0 | fake | `openai4s lab add robots/cognitiveaisystems__mikasa-robo` |
 | [MiniGrid BlockedUnlockPickup (MiniGrid-BlockedUnlockPickup-v0)](playground/robots/farama-foundation__minigrid/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__minigrid` |
 | [MiniWorld Maze (gymnasium simulation)](playground/robots/maximecb__gym-miniworld/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/maximecb__gym-miniworld` |
-| [mjlab manipulation Droid (MuJoCo simulation)](playground/robots/omarrayyann__mjlab_manipulation/README.md) | simulated | R0 | fake | `openai4s lab add robots/omarrayyann__mjlab_manipulation` |
+| [mjlab manipulation Droid (MuJoCo simulation)](playground/robots/omarrayyann__mjlab_manipulation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/omarrayyann__mjlab_manipulation` |
 | [MJRL swimmer (MuJoCo model)](playground/robots/aravindr93__mjrl/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/aravindr93__mjrl` |
 | [MMK2 mobile manipulator floor scene (MuJoCo)](playground/robots/tatp-233__discoverse/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/tatp-233__discoverse` |
 | [MO-Gymnasium FishWood (fishwood-v0)](playground/robots/farama-foundation__mo-gymnasium/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__mo-gymnasium` |
@@ -306,7 +306,7 @@
 | [Ravens PyBullet manipulation environment](playground/robots/google-research__ravens/README.md) | simulated | R0 | fake | `openai4s lab add robots/google-research__ravens` |
 | [Ravens Visual Foresight (PyBullet rearrangement benchmark)](playground/robots/chirikjianlab__ravens_visual_foresight/README.md) | simulated | R0 | fake | `openai4s lab add robots/chirikjianlab__ravens_visual_foresight` |
 | [REALRobot2020 Kuka iiwa tabletop (PyBullet simulation)](playground/robots/aicrowd__real_robots/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/aicrowd__real_robots` |
-| [Rex-gym RexWalk-v0 (quadruped walk simulation)](playground/robots/nicrusso7__rex-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/nicrusso7__rex-gym` |
+| [Rex-gym RexWalk-v0 (quadruped walk simulation)](playground/robots/nicrusso7__rex-gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nicrusso7__rex-gym` |
 | [rl-arch-assembly StackingTask (simulated UR10 placing)](playground/robots/b4be1__rl-arch-assembly/README.md) | simulated | R1 | fake | `openai4s lab add robots/b4be1__rl-arch-assembly` |
 | [rl_rvo_nav multi-robot navigation (mrnav-v1)](playground/robots/hanruihua__rl_rvo_nav/README.md) | simulated | R0 | fake | `openai4s lab add robots/hanruihua__rl_rvo_nav` |
 | [RLBench reach_target (state observations)](playground/robots/stepjam__rlbench/README.md) | simulated | R0 | fake | `openai4s lab add robots/stepjam__rlbench` |
@@ -433,7 +433,7 @@
 | [URSim underwater-vehicle simulator](playground/robots/srmauvsoftware__ursim/README.md) | simulated | R0 | fake | `openai4s lab add robots/srmauvsoftware__ursim` |
 | [USV_SIM_LSA differential USV simulator](playground/robots/disaster-robotics-proalertas__usv_sim_lsa/README.md) | simulated | R2 | fake | `openai4s lab add robots/disaster-robotics-proalertas__usv_sim_lsa` |
 | [UUV Simulator underwater current environment](playground/robots/uuvsimulator__uuv_simulator/README.md) | simulated | R1 | fake | `openai4s lab add robots/uuvsimulator__uuv_simulator` |
-| [Variational Automation Benchmark single-arm environment](playground/robots/ehehee__variational-automation-benchmark/README.md) | simulated | R0 | fake | `openai4s lab add robots/ehehee__variational-automation-benchmark` |
+| [Variational Automation Benchmark single-arm environment](playground/robots/ehehee__variational-automation-benchmark/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ehehee__variational-automation-benchmark` |
 | [Video to Data G1 29dof MuJoCo scene](playground/robots/nvidia-isaac__video_to_data/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nvidia-isaac__video_to_data` |
 | [VIMA-Bench multimodal robot manipulation benchmark (PyBullet)](playground/robots/vimalabs__vimabench/README.md) | simulated | R0 | fake | `openai4s lab add robots/vimalabs__vimabench` |
 | [Virtual RobotX (VRX) simulation environment](playground/robots/osrf__vrx/README.md) | simulated | R2 | fake | `openai4s lab add robots/osrf__vrx` |
@@ -587,7 +587,7 @@
 | [Duro Inertial GPS ROS 1 driver](playground/robots/szenergy__duro_gps_driver/README.md) | hardware | R0 | fake | `openai4s lab add robots/szenergy__duro_gps_driver` |
 | [Easys simulated camera and balloon detector](playground/robots/hrjp__easys_sim/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/hrjp__easys_sim` |
 | [Gazebo object state (gazebo_grasp)](playground/robots/jerry-liubb__gazebo_grasp/README.md) | simulated | R0 | fake | `openai4s lab add robots/jerry-liubb__gazebo_grasp` |
-| [Hakoniwa infra-sensor position publisher](playground/robots/toppers__hakoniwa-digital-twin/README.md) | simulated | R1 | fake | `openai4s lab add robots/toppers__hakoniwa-digital-twin` |
+| [Hakoniwa infra-sensor position publisher](playground/robots/toppers__hakoniwa-digital-twin/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/toppers__hakoniwa-digital-twin` |
 | [IDS uEye camera (pydcu ueye.camera)](playground/labs/bernardokyotoku__pydcu/README.md) | hardware | R1 | fake | `openai4s lab add labs/bernardokyotoku__pydcu` |
 | [iGibson TurtleBot RGB camera](playground/robots/goanywherenus__sim_igibson_ros/README.md) | simulated | R0 | fake | `openai4s lab add robots/goanywherenus__sim_igibson_ros` |
 | [Intel RealSense D400 series camera](playground/robots/intel__ros2_intel_realsense/README.md) | hardware | R0 | fake | `openai4s lab add robots/intel__ros2_intel_realsense` |
