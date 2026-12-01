@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 196 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 202 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -38,7 +38,7 @@
 | [BEHAVIOR-1K OmniGibson environment (simulated)](playground/robots/stanfordvl__behavior-1k/README.md) | simulated | R0 | fake | `openai4s lab add robots/stanfordvl__behavior-1k` |
 | [Berkeley Humanoid rough-terrain velocity task (Isaac Lab)](playground/robots/hybridrobotics__isaac_berkeley_humanoid/README.md) | simulated | R0 | fake | `openai4s lab add robots/hybridrobotics__isaac_berkeley_humanoid` |
 | [BeyondMimic Tracking-Flat-G1-v0 (Isaac Lab manager-based environment)](playground/robots/hybridrobotics__whole_body_tracking/README.md) | simulated | R0 | fake | `openai4s lab add robots/hybridrobotics__whole_body_tracking` |
-| [BiGym 2.0 DrawerTopOpenG1 (G1 humanoid manipulation)](playground/robots/swirl-uk__bigym2/README.md) | simulated | R0 | fake | `openai4s lab add robots/swirl-uk__bigym2` |
+| [BiGym 2.0 DrawerTopOpenG1 (G1 humanoid manipulation)](playground/robots/swirl-uk__bigym2/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/swirl-uk__bigym2` |
 | [BiGym DrawerTopOpen (H1 analytic fake)](playground/robots/neuracoreai__bigym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/neuracoreai__bigym` |
 | [Bimanual cooking kitchen (MuJoCo scene)](playground/robots/froststar16__bimanual-cooking-sim/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/froststar16__bimanual-cooking-sim` |
 | [BlindVLA ManiSkill Empty-v1 (Panda)](playground/robots/cognitiveaisystems__blindvla/README.md) | simulated | R0 | fake | `openai4s lab add robots/cognitiveaisystems__blindvla` |
@@ -123,10 +123,10 @@
 | [Grip PickAndPlaceEnvironment (pybullet)](playground/robots/dyson-ai__grip/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/dyson-ai__grip` |
 | [GSWorld RealFr3-v1 (empty scene, FR3 UMI)](playground/robots/luccachiang__gsworld/README.md) | simulated | R0 | fake | `openai4s lab add robots/luccachiang__gsworld` |
 | [Gym AGX BendWire-v0 (deformable linear object)](playground/robots/ritalaezza__gym-agx/README.md) | simulated | R0 | fake | `openai4s lab add robots/ritalaezza__gym-agx` |
-| [Gym Aloha bimanual insertion (AlohaInsertion-v0)](playground/robots/abrar2652__imitation-learning-aloha/README.md) | simulated | R0 | fake | `openai4s lab add robots/abrar2652__imitation-learning-aloha` |
-| [Gym line follower (PyBullet line-following simulator)](playground/robots/nplan__gym-line-follower/README.md) | simulated | R0 | fake | `openai4s lab add robots/nplan__gym-line-follower` |
+| [Gym Aloha bimanual insertion (AlohaInsertion-v0)](playground/robots/abrar2652__imitation-learning-aloha/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/abrar2652__imitation-learning-aloha` |
+| [Gym line follower (PyBullet line-following simulator)](playground/robots/nplan__gym-line-follower/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nplan__gym-line-follower` |
 | [Gym Trading Env TradingEnv](playground/robots/clementperroud__gym-trading-env/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/clementperroud__gym-trading-env` |
-| [gym-aloha ALOHA bimanual simulation (AlohaInsertion-v0)](playground/gym-aloha/README.md) | simulated | R0 | fake | `openai4s lab add robots/huggingface__gym-aloha` |
+| [gym-aloha ALOHA bimanual simulation (AlohaInsertion-v0)](playground/gym-aloha/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/huggingface__gym-aloha` |
 | [gym-dart DartCartPole-v0 (DART cart-pole)](playground/robots/dartsim__gym-dart/README.md) | simulated | R0 | fake | `openai4s lab add robots/dartsim__gym-dart` |
 | [Gym-Duckietown MultiMap-v0 (two-map camera simulator)](playground/robots/duckietown__gym-duckietown/README.md) | simulated | R0 | fake | `openai4s lab add robots/duckietown__gym-duckietown` |
 | [gym-fx backtrader trading environment](playground/robots/harveybc__gym-fx/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/harveybc__gym-fx` |
@@ -135,7 +135,7 @@
 | [Gym-Gazebo-Sim CartpoleEnv-v0](playground/robots/enph353__gym-gazebo-sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/enph353__gym-gazebo-sim` |
 | [gym-gazebo2 MARA simulated arm](playground/robots/acutronicrobotics__gym-gazebo2/README.md) | simulated | R2 | fake | `openai4s lab add robots/acutronicrobotics__gym-gazebo2` |
 | [gym-ignition CartPoleDiscreteBalancing-Gazebo-v0](playground/robots/robotology-legacy__gym-ignition/README.md) | simulated | R0 | fake | `openai4s lab add robots/robotology-legacy__gym-ignition` |
-| [gym-marl-reconnaissance ReconArena (recon-arena-v0)](playground/robots/jacopopan__gym-marl-reconnaissance/README.md) | simulated | R0 | fake | `openai4s lab add robots/jacopopan__gym-marl-reconnaissance` |
+| [gym-marl-reconnaissance ReconArena (recon-arena-v0)](playground/robots/jacopopan__gym-marl-reconnaissance/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/jacopopan__gym-marl-reconnaissance` |
 | [gym-maze maze-v0 (5x5 sample maze)](playground/robots/mattchantk__gym-maze/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mattchantk__gym-maze` |
 | [gym-muller_brown discrete Muller-Brown potential](playground/gym-muller_brown/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add labs/jjgoings__gym-muller_brown` |
 | [gym-navigation NavigationTrack-v0 (2-D navigation simulation)](playground/robots/nickgeramanis__gym-navigation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nickgeramanis__gym-navigation` |
@@ -454,7 +454,7 @@
 | [WorldComposer Tableware (Isaac Lab DirectRLEnv)](playground/robots/jaber628__worldcomposer/README.md) | simulated | R0 | fake | `openai4s lab add robots/jaber628__worldcomposer` |
 | [WPR Gazebo mobile-robot simulation](playground/robots/6-robot__wpr_simulation/README.md) | simulated | R2 | fake | `openai4s lab add robots/6-robot__wpr_simulation` |
 | [Wuji Hand left with soft pad (MuJoCo)](playground/robots/wuji-technology__wuji-description/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/wuji-technology__wuji-description` |
-| [Yertle quadruped locomotion environment (PyBullet)](playground/robots/jerome-graves__yertle/README.md) | simulated | R0 | fake | `openai4s lab add robots/jerome-graves__yertle` |
+| [Yertle quadruped locomotion environment (PyBullet)](playground/robots/jerome-graves__yertle/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/jerome-graves__yertle` |
 
 ## Electronics and measurement
 
