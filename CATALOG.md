@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 210 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 211 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -435,7 +435,7 @@
 | [UUV Simulator underwater current environment](playground/robots/uuvsimulator__uuv_simulator/README.md) | simulated | R1 | fake | `openai4s lab add robots/uuvsimulator__uuv_simulator` |
 | [Variational Automation Benchmark single-arm environment](playground/robots/ehehee__variational-automation-benchmark/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ehehee__variational-automation-benchmark` |
 | [Video to Data G1 29dof MuJoCo scene](playground/robots/nvidia-isaac__video_to_data/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nvidia-isaac__video_to_data` |
-| [VIMA-Bench multimodal robot manipulation benchmark (PyBullet)](playground/robots/vimalabs__vimabench/README.md) | simulated | R0 | fake | `openai4s lab add robots/vimalabs__vimabench` |
+| [VIMA-Bench visual_manipulation, text-prompt variant (PyBullet)](playground/robots/vimalabs__vimabench/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vimalabs__vimabench` |
 | [Virtual RobotX (VRX) simulation environment](playground/robots/osrf__vrx/README.md) | simulated | R2 | fake | `openai4s lab add robots/osrf__vrx` |
 | [VisFly NavigationEnv (Habitat-Sim quadrotor navigation)](playground/robots/sjtu-visys-team__visfly/README.md) | simulated | R0 | fake | `openai4s lab add robots/sjtu-visys-team__visfly` |
 | [ViZDoom Basic (Gymnasium)](playground/robots/farama-foundation__vizdoom/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__vizdoom` |
