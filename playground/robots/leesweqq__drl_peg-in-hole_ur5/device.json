@@ -18,7 +18,8 @@
   "mode": "simulated",
   "risk": "R0",
   "backends": [
-    "fake"
+    "fake",
+    "sim"
   ],
   "validation": {
     "backend": "fake",
@@ -28,9 +29,20 @@
     {
       "backend": "fake",
       "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/amd64",
+      "python": "3.10",
+      "checked_at": "2026-11-30"
     }
   ],
   "install_openai4s": "openai4s lab add robots/leesweqq__drl_peg-in-hole_ur5",
   "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/leesweqq__drl_peg-in-hole_ur5 --backend fake --port 7400",
-  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/leesweqq__drl_peg-in-hole_ur5 --backend fake --mcp"
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/leesweqq__drl_peg-in-hole_ur5 --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/leesweqq__drl_peg-in-hole_ur5",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/leesweqq__drl_peg-in-hole_ur5",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/leesweqq__drl_peg-in-hole_ur5 --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/leesweqq__drl_peg-in-hole_ur5 --backend sim"
 }
