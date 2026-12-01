@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 209 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 210 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -340,7 +340,7 @@
 | [ROBOTIS AI Worker FFW-BG2 (MuJoCo model)](playground/robots/robotis-git__robotis_mujoco_menagerie/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/robotis-git__robotis_mujoco_menagerie` |
 | [ROBOTIS TurtleBot3 fake simulation node](playground/robots/robotis-git__turtlebot3_simulations/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/robotis-git__turtlebot3_simulations` |
 | [Roboverse Widow250Grasp-v0 (PyBullet WidowX 250 simulation)](playground/robots/avisingh599__roboverse/README.md) | simulated | R0 | fake | `openai4s lab add robots/avisingh599__roboverse` |
-| [robust-gymnasium CartPole-v1 (classic control)](playground/robots/sail-research-lab__robust-gymnasium/README.md) | simulated | R0 | fake | `openai4s lab add robots/sail-research-lab__robust-gymnasium` |
+| [robust-gymnasium CartPole-v1 (classic control)](playground/robots/sail-research-lab__robust-gymnasium/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/sail-research-lab__robust-gymnasium` |
 | [ROS Gazebo Gym PandaReach-v1 (Franka Panda reach, simulated)](playground/robots/rickstaa__ros-gazebo-gym/README.md) | simulated | R2 | fake | `openai4s lab add robots/rickstaa__ros-gazebo-gym` |
 | [ros_autonomous_slam TurtleBot3 exploration stack](playground/robots/fazildgr8__ros_autonomous_slam/README.md) | simulated | R0 | fake | `openai4s lab add robots/fazildgr8__ros_autonomous_slam` |
 | [Rotary inverted pendulum (MuJoCo Gymnasium environment)](playground/robots/ferrolho__rotary-inverted-pendulum/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ferrolho__rotary-inverted-pendulum` |
