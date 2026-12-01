@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 191 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 196 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -139,8 +139,8 @@
 | [gym-maze maze-v0 (5x5 sample maze)](playground/robots/mattchantk__gym-maze/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mattchantk__gym-maze` |
 | [gym-muller_brown discrete Muller-Brown potential](playground/gym-muller_brown/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add labs/jjgoings__gym-muller_brown` |
 | [gym-navigation NavigationTrack-v0 (2-D navigation simulation)](playground/robots/nickgeramanis__gym-navigation/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nickgeramanis__gym-navigation` |
-| [gym-panda PandaEnv (PyBullet grasping)](playground/robots/mahyaret__gym-panda/README.md) | simulated | R0 | fake | `openai4s lab add robots/mahyaret__gym-panda` |
-| [gym-panda-reach panda-reach-v0 (PyBullet)](playground/robots/mcarfagno__gym-panda-reach/README.md) | simulated | R0 | fake | `openai4s lab add robots/mcarfagno__gym-panda-reach` |
+| [gym-panda PandaEnv (PyBullet grasping)](playground/robots/mahyaret__gym-panda/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mahyaret__gym-panda` |
+| [gym-panda-reach panda-reach-v0 (PyBullet)](playground/robots/mcarfagno__gym-panda-reach/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/mcarfagno__gym-panda-reach` |
 | [gym-pusht PushT 2D manipulation simulation (PushT-v0)](playground/gym-pusht/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/huggingface__gym-pusht` |
 | [gym-pybullet-drones CtrlAviary (ctrl-aviary-v0)](playground/robots/learnsyslab__gym-pybullet-drones/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/learnsyslab__gym-pybullet-drones` |
 | [gym-quadruped MuJoCo quadruped locomotion environment](playground/robots/iit-dlslab__gym-quadruped/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/iit-dlslab__gym-quadruped` |
@@ -178,7 +178,7 @@
 | [Isaac Lab Flamingo velocity flat constraint task](playground/robots/jaykorea__isaac-rl-two-wheel-legged-bot/README.md) | simulated | R0 | fake | `openai4s lab add robots/jaykorea__isaac-rl-two-wheel-legged-bot` |
 | [Isaac Lab Locomotion-Go2-Flat quadruped locomotion task](playground/robots/iit-dlslab__basic-locomotion-isaaclab/README.md) | simulated | R0 | fake | `openai4s lab add robots/iit-dlslab__basic-locomotion-isaaclab` |
 | [Isaac Lab-Arena (Isaac Lab manager-based Gymnasium environment)](playground/robots/isaac-sim__isaaclab-arena/README.md) | simulated | R0 | fake | `openai4s lab add robots/isaac-sim__isaaclab-arena` |
-| [Itomori Navigation2D UAV environment](playground/robots/gustavo-moura__itomori/README.md) | simulated | R0 | fake | `openai4s lab add robots/gustavo-moura__itomori` |
+| [Itomori Navigation2D UAV environment](playground/robots/gustavo-moura__itomori/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/gustavo-moura__itomori` |
 | [JEPLO Unitree Go2 locomotion (Isaac Lab)](playground/robots/asig-x__jeplo/README.md) | simulated | R0 | fake | `openai4s lab add robots/asig-x__jeplo` |
 | [Jiminy CartPole (gym_jiminy)](playground/robots/duburcqa__jiminy/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/duburcqa__jiminy` |
 | [JSBGym Cessna 172 heading-control environment (FlightGear disabled)](playground/robots/sryu1__jsbgym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/sryu1__jsbgym` |
@@ -293,8 +293,8 @@
 | [Project AirSim drone-landing environment](playground/robots/iamaisim__projectairsim/README.md) | simulated | R0 | fake | `openai4s lab add robots/iamaisim__projectairsim` |
 | [PyBullet Gymperium inverted pendulum (InvertedPendulumPyBulletEnv-v0)](playground/robots/benelot__pybullet-gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/benelot__pybullet-gym` |
 | [PyBullet iCubReach-v0 (iCub reach simulation)](playground/robots/hsp-iit__pybullet-robot-envs/README.md) | simulated | R0 | fake | `openai4s lab add robots/hsp-iit__pybullet-robot-envs` |
-| [PyBullet UR5 peg-in-hole Gymnasium environment](playground/robots/leesweqq__drl_peg-in-hole_ur5/README.md) | simulated | R0 | fake | `openai4s lab add robots/leesweqq__drl_peg-in-hole_ur5` |
-| [Pybullet-Gym-Drone DroneNavigation-v0](playground/robots/hyqshr__pybullet-gym-drones/README.md) | simulated | R0 | fake | `openai4s lab add robots/hyqshr__pybullet-gym-drones` |
+| [PyBullet UR5 peg-in-hole Gymnasium environment](playground/robots/leesweqq__drl_peg-in-hole_ur5/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/leesweqq__drl_peg-in-hole_ur5` |
+| [Pybullet-Gym-Drone DroneNavigation-v0](playground/robots/hyqshr__pybullet-gym-drones/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/hyqshr__pybullet-gym-drones` |
 | [pybullet_multigoal_gym KukaBlockStack (parallel jaw, sparse reward)](playground/robots/ianyangchina__pybullet_multigoal_gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ianyangchina__pybullet_multigoal_gym` |
 | [PyFlyt QuadX Hover (Gymnasium environment)](playground/robots/jjshoots__pyflyt/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/jjshoots__pyflyt` |
 | [PyRoboSim world simulator](playground/robots/sea-bass__pyrobosim/README.md) | simulated | R1 | fake, real simulator | `openai4s lab add robots/sea-bass__pyrobosim` |
