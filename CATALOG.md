@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 214 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 215 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -223,7 +223,7 @@
 | [Mars Explorer v0.1 (grid-world exploration)](playground/robots/dimikout3__marsexplorer/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/dimikout3__marsexplorer` |
 | [Matterix Test Beakers Franka (Isaac Lab simulation)](playground/labs/accelerationconsortium__matterix/README.md) | simulated | R0 | fake | `openai4s lab add labs/accelerationconsortium__matterix` |
 | [ME5413 Gazebo course world](playground/robots/nus-advanced-robotics-centre__me5413_final_project/README.md) | simulated | R0 | fake | `openai4s lab add robots/nus-advanced-robotics-centre__me5413_final_project` |
-| [Meta-World assembly through the metaworld2gym wrapper (simulated)](playground/robots/zibindong__metaworld2gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/zibindong__metaworld2gym` |
+| [Meta-World assembly through the metaworld2gym wrapper (simulated)](playground/robots/zibindong__metaworld2gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/zibindong__metaworld2gym` |
 | [Meta-World assembly-v3 (Sawyer nut assembly, simulated)](playground/robots/farama-foundation__metaworld/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__metaworld` |
 | [MetaDrive driving simulator (Gymnasium environment)](playground/robots/metadriverse__metadrive/README.md) | simulated | R0 | fake | `openai4s lab add robots/metadriverse__metadrive` |
 | [MetaGym Bandits (bandits-v0)](playground/robots/paddlepaddle__metagym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/paddlepaddle__metagym` |
