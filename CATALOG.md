@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 213 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 214 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -169,7 +169,7 @@
 | [HumanoidGen blocks_stack_easy (ManiSkill table task)](playground/robots/telehuman__humanoidgen/README.md) | simulated | R0 | fake | `openai4s lab add robots/telehuman__humanoidgen` |
 | [HumanoidToolBench G1BallMove-L0-S (MuJoCo G1 tool-use simulation)](playground/robots/snu-pi__humanoidtoolbench/README.md) | simulated | R0 | fake | `openai4s lab add robots/snu-pi__humanoidtoolbench` |
 | [ICRA RoboMaster AI Challenge simulator](playground/robots/yizhengzhang1__robomaster-simulator/README.md) | simulated | R2 | fake | `openai4s lab add robots/yizhengzhang1__robomaster-simulator` |
-| [IKEA Furniture Assembly IKEASawyer-v0 (Gym simulation, simulated)](playground/robots/clvrai__furniture/README.md) | simulated | R0 | fake | `openai4s lab add robots/clvrai__furniture` |
+| [IKEA Furniture Assembly IKEASawyer-v0 (Gym simulation, simulated)](playground/robots/clvrai__furniture/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/clvrai__furniture` |
 | [InternUtopia Gymnasium environment (Isaac Sim)](playground/robots/internrobotics__internutopia/README.md) | simulated | R0 | fake | `openai4s lab add robots/internrobotics__internutopia` |
 | [Isaac Drone Racer (Isaac Lab Gymnasium environment)](playground/robots/kousheekc__isaac_drone_racer/README.md) | simulated | R0 | fake | `openai4s lab add robots/kousheekc__isaac_drone_racer` |
 | [Isaac Gym Ant (simulated)](playground/robots/isaac-sim__isaacgymenvs/README.md) | simulated | R0 | fake | `openai4s lab add robots/isaac-sim__isaacgymenvs` |
