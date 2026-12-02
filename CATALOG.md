@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 212 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 213 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -75,7 +75,7 @@
 | [DexJoCo bimanual assembly (MuJoCo scene)](playground/robots/brave-eai__dexjoco/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/brave-eai__dexjoco` |
 | [DexPoint Allegro relocation (SAPIEN manipulation simulation)](playground/robots/yzqin__dexpoint-release/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/yzqin__dexpoint-release` |
 | [DexRobot DexHand021 (Isaac Gym environment)](playground/robots/dexrobot__dexrobot_isaac/README.md) | simulated | R0 | fake | `openai4s lab add robots/dexrobot__dexrobot_isaac` |
-| [Dexterous Gym EggHandOver-v0 (two fixed Shadow hands, egg handover)](playground/robots/henrycharlesworth__dexterous-gym/README.md) | simulated | R0 | fake | `openai4s lab add robots/henrycharlesworth__dexterous-gym` |
+| [Dexterous Gym EggHandOver-v0 (two fixed Shadow hands, egg handover)](playground/robots/henrycharlesworth__dexterous-gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/henrycharlesworth__dexterous-gym` |
 | [DexVerse GraspKettle (floating right Shadow hand, Isaac Lab)](playground/robots/ycyao216__dexverse/README.md) | simulated | R0 | fake | `openai4s lab add robots/ycyao216__dexverse` |
 | [DiffTactile box_open tactile simulator (Gymnasium)](playground/robots/genesis-embodied-ai__difftactile/README.md) | simulated | R0 | fake | `openai4s lab add robots/genesis-embodied-ai__difftactile` |
 | [Digit v3 box tower of Hanoi (MuJoCo model)](playground/robots/osudrl__humanoid_hanoi/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/osudrl__humanoid_hanoi` |
