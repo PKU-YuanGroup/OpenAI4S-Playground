@@ -5,7 +5,7 @@
   "title": "sjtu_drone Gazebo quadrotor simulation",
   "category": "Simulation",
   "topic": "UAVs",
-  "intro": "sjtu_drone Gazebo quadrotor simulation, adapted from novog93/sjtu_drone. It reads `read_last_cmd_vel`, `read_state`, `read_pose` and `read_mode`; runs `takeoff`, `land`, `reset`, `publish_cmd_vel` and 3 more. `takeoff`: publish one std_msgs/Empty on /simple_drone/takeoff. The callback only moves the state machine from LANDED_MODEL to TAKINGOFF_MODEL; the receipt proves the publication, not that the simulated drone left the ground. A simulator: the market serves it with a stand-in that needs no simulator install.",
+  "intro": "sjtu_drone Gazebo quadrotor simulation, adapted from novog93/sjtu_drone. It reads `read_state` and `read_pose`; runs `takeoff`, `land`, `reset`, `publish_cmd_vel` and 3 more. `takeoff`: publish one std_msgs/Empty on /simple_drone/takeoff. The callback only moves the state machine from LANDED_MODEL to TAKINGOFF_MODEL; the receipt proves the publication, not that the simulated drone left the ground. A simulator: the market serves it with a stand-in that needs no simulator install.",
   "website": "https://mhs.openai4s.org/market/robots/novog93__sjtu_drone/",
   "upstream": {
     "repo_url": "https://github.com/novog93/sjtu_drone",
@@ -28,9 +28,20 @@
     {
       "backend": "fake",
       "status": "contract_checked"
+    },
+    {
+      "backend": "sim",
+      "status": "contract_checked",
+      "platform": "linux/amd64",
+      "python": "3.10",
+      "checked_at": "2026-12-01"
     }
   ],
   "install_openai4s": "openai4s lab add robots/novog93__sjtu_drone",
   "serve_http": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/novog93__sjtu_drone --backend fake --port 7400",
-  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/novog93__sjtu_drone --backend fake --mcp"
+  "serve_mcp": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs serve mhs/MHS/drivers/robots/novog93__sjtu_drone --backend fake --mcp",
+  "fetch_upstream": "python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/novog93__sjtu_drone",
+  "build_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/novog93__sjtu_drone",
+  "serve_sim": "PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/novog93__sjtu_drone --stdio",
+  "install_openai4s_sim": "openai4s lab add robots/novog93__sjtu_drone --backend sim"
 }

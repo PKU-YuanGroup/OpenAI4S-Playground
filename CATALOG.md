@@ -2,7 +2,7 @@
 
 799 OpenMHS market devices, grouped by category. Install any of them into the OpenAI4S Lab with
 `openai4s lab add <id>`; every page has the standalone and MCP commands too. Search and filter on
-[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 215 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
+[https://mhs.openai4s.org/market/](https://mhs.openai4s.org/market/). "Checked on" lists the backends the package's gate passed on: 221 simulations also passed on their real upstream simulator and can be run there (`--backend sim`).
 
 [Simulation (445)](#simulation) · [Electronics and measurement (109)](#electronics-and-measurement) · [Sensors and cameras (46)](#sensors-and-cameras) · [Motion control (40)](#motion-control) · [Robot arms and grippers (36)](#robot-arms-and-grippers) · [Liquid handling and fluidics (33)](#liquid-handling-and-fluidics) · [Optics and microscopy (31)](#optics-and-microscopy) · [Mobile robots (21)](#mobile-robots) · [Thermal and process control (21)](#thermal-and-process-control) · [Spectroscopy (13)](#spectroscopy) · [Other devices (4)](#other-devices)
 
@@ -359,7 +359,7 @@
 | [SIMPLE Franka tabletop grasp (MuJoCo)](playground/robots/physical-superintelligence-lab__simple/README.md) | simulated | R0 | fake | `openai4s lab add robots/physical-superintelligence-lab__simple` |
 | [Simple Humanoid (MuJoCo MJCF model)](playground/robots/simple-robotics__simple/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/simple-robotics__simple` |
 | [SimplerEnv ManiSkill2 real2sim (GraspSingleCokeCanInScene-v0)](playground/robots/simpler-env__maniskill2_real2sim/README.md) | simulated | R0 | fake | `openai4s lab add robots/simpler-env__maniskill2_real2sim` |
-| [sjtu_drone Gazebo quadrotor simulation](playground/robots/novog93__sjtu_drone/README.md) | simulated | R2 | fake | `openai4s lab add robots/novog93__sjtu_drone` |
+| [sjtu_drone Gazebo quadrotor simulation](playground/robots/novog93__sjtu_drone/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/novog93__sjtu_drone` |
 | [Skill-aware Panda-gym PandaSkillAware-v3 (PyBullet)](playground/robots/uoe-agents__skill-aware-panda-gym/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/uoe-agents__skill-aware-panda-gym` |
 | [Slimebot Volleyball 1-vs-1 (Gym simulation)](playground/robots/jbakams__slimebot-volleyball/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/jbakams__slimebot-volleyball` |
 | [SO-100 MuJoCo Env01-v1 (reach the block)](playground/robots/lachlanhurst__so100-mujoco-rl/README.md) | simulated | R0 | fake | `openai4s lab add robots/lachlanhurst__so100-mujoco-rl` |
@@ -393,7 +393,7 @@
 | [TDW-MAT transport_challenge_MA (ThreeDWorld multi-agent transport)](playground/robots/umass-foundation-model__co-llm-agents/README.md) | simulated | R0 | fake | `openai4s lab add robots/umass-foundation-model__co-llm-agents` |
 | [Tiny Differentiable Simulator CartPole (CartpolePyTinyDiffSim-v0)](playground/robots/erwincoumans__tiny-differentiable-simulator/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/erwincoumans__tiny-differentiable-simulator` |
 | [ToddlerBot 2XC scene (MuJoCo)](playground/robots/hshi74__toddlerbot/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/hshi74__toddlerbot` |
-| [TortoiseBot Ignition simulation environment](playground/robots/rigbetellabs__tortoisebot/README.md) | simulated | R2 | fake | `openai4s lab add robots/rigbetellabs__tortoisebot` |
+| [TortoiseBot Ignition simulation environment](playground/robots/rigbetellabs__tortoisebot/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/rigbetellabs__tortoisebot` |
 | [TrackerLab Unitree G1 23-DoF motion tracking (Isaac Lab simulation)](playground/robots/renforce-dynamics__trackerlab/README.md) | simulated | R0 | fake | `openai4s lab add robots/renforce-dynamics__trackerlab` |
 | [trajopt 7-DoF reacher MuJoCo model](playground/robots/aravindr93__trajopt/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/aravindr93__trajopt` |
 | [TRLC DK1 bimanual blocks scene (robo-lab)](playground/robots/joshnegreanu__robo-lab/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/joshnegreanu__robo-lab` |
@@ -436,7 +436,7 @@
 | [Variational Automation Benchmark single-arm environment](playground/robots/ehehee__variational-automation-benchmark/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/ehehee__variational-automation-benchmark` |
 | [Video to Data G1 29dof MuJoCo scene](playground/robots/nvidia-isaac__video_to_data/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/nvidia-isaac__video_to_data` |
 | [VIMA-Bench visual_manipulation, text-prompt variant (PyBullet)](playground/robots/vimalabs__vimabench/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/vimalabs__vimabench` |
-| [Virtual RobotX (VRX) simulation environment](playground/robots/osrf__vrx/README.md) | simulated | R2 | fake | `openai4s lab add robots/osrf__vrx` |
+| [Virtual RobotX (VRX) simulation environment](playground/robots/osrf__vrx/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/osrf__vrx` |
 | [VisFly NavigationEnv (Habitat-Sim quadrotor navigation)](playground/robots/sjtu-visys-team__visfly/README.md) | simulated | R0 | fake | `openai4s lab add robots/sjtu-visys-team__visfly` |
 | [ViZDoom Basic (Gymnasium)](playground/robots/farama-foundation__vizdoom/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/farama-foundation__vizdoom` |
 | [VLABench xArm7 (MuJoCo scene)](playground/robots/openmoss__vlabench/README.md) | simulated | R0 | fake, real simulator | `openai4s lab add robots/openmoss__vlabench` |
@@ -673,7 +673,7 @@
 | [Anki Cozmo robot (cozmo.robot.Robot)](playground/robots/anki__cozmo-python-sdk/README.md) | hardware | R1 | fake | `openai4s lab add robots/anki__cozmo-python-sdk` |
 | [Anycubic i3 Mega pipettebot gantry](playground/labs/qte77__i3mega-pipettebot/README.md) | hardware | R2 | fake | `openai4s lab add labs/qte77__i3mega-pipettebot` |
 | [BCR 7-DOF arm](playground/robots/blackcoffeerobotics__bcr_arm/README.md) | simulated | R2 | fake | `openai4s lab add robots/blackcoffeerobotics__bcr_arm` |
-| [cambel ur_gripper_gz Hand-E gz-sim bringup](playground/robots/cambel__ur3/README.md) | simulated | R2 | fake | `openai4s lab add robots/cambel__ur3` |
+| [cambel ur_gripper_gz Hand-E gz-sim bringup](playground/robots/cambel__ur3/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/cambel__ur3` |
 | [CubOS gantry (cubos.gantry.gantry:Gantry)](playground/labs/ursa-laboratories__cubos/README.md) | hardware | R2 | fake | `openai4s lab add labs/ursa-laboratories__cubos` |
 | [Digital Dream Labs Cozmo (pycozmo.Client)](playground/robots/zayfod__pycozmo/README.md) | hardware | R1 | fake | `openai4s lab add robots/zayfod__pycozmo` |
 | [Dobot V4 series arm (TCP/IP Python SDK)](playground/robots/dobot-arm__tcp-ip-python-v4/README.md) | hardware | R2 | fake | `openai4s lab add robots/dobot-arm__tcp-ip-python-v4` |
@@ -792,14 +792,14 @@
 | [Boston Dynamics Spot (bosdyn.client.robot.Robot)](playground/robots/boston-dynamics__spot-sdk/README.md) | hardware | R2 | fake | `openai4s lab add robots/boston-dynamics__spot-sdk` |
 | [Crazyflie 2.x (CrazyFlyt DroneController)](playground/robots/jjshoots__crazyflyt/README.md) | hardware | R2 | fake | `openai4s lab add robots/jjshoots__crazyflyt` |
 | [Duke Humanoid V1 (biped_controller.BipedController)](playground/robots/generalroboticslab__dukehumanoidhardwarecontrol/README.md) | hardware | R2 | fake | `openai4s lab add robots/generalroboticslab__dukehumanoidhardwarecontrol` |
-| [linorobot2 Gazebo mobile-base environment](playground/robots/linorobot__linorobot2/README.md) | simulated | R2 | fake | `openai4s lab add robots/linorobot__linorobot2` |
+| [linorobot2 Gazebo mobile-base environment](playground/robots/linorobot__linorobot2/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/linorobot__linorobot2` |
 | [MindSpaceInc Spot Mini MuJoCo ROS 2 simulator](playground/robots/mindspaceinc__spot-mujoco-ros2/README.md) | simulated | R2 | fake | `openai4s lab add robots/mindspaceinc__spot-mujoco-ros2` |
 | [MRS Crazyflies cf_1 velocity interface](playground/robots/larics__mrs_crazyflies/README.md) | simulated | R2 | fake | `openai4s lab add robots/larics__mrs_crazyflies` |
 | [MVSim vehicle through MVSim's services](playground/robots/mrpt__mvsim/README.md) | simulated | R2 | fake | `openai4s lab add robots/mrpt__mvsim` |
 | [Petoi OpenCat quadruped](playground/robots/petoicamp__opencat-quadruped-robot/README.md) | hardware | R2 | fake | `openai4s lab add robots/petoicamp__opencat-quadruped-robot` |
 | [ROBOTIS TurtleBot3 mobile base](playground/robots/robotis-git__turtlebot3/README.md) | hardware | R2 | fake | `openai4s lab add robots/robotis-git__turtlebot3` |
 | [ros2-amr-simulation differential-drive base](playground/robots/karthik0497__ros2-amr-simulation/README.md) | simulated | R2 | fake | `openai4s lab add robots/karthik0497__ros2-amr-simulation` |
-| [Spot quadruped in an Ignition/Gazebo ROS 2 simulation](playground/robots/justyx404__spot_gazebo_ros2/README.md) | simulated | R2 | fake | `openai4s lab add robots/justyx404__spot_gazebo_ros2` |
+| [Spot quadruped in an Ignition/Gazebo ROS 2 simulation](playground/robots/justyx404__spot_gazebo_ros2/README.md) | simulated | R2 | fake, real simulator | `openai4s lab add robots/justyx404__spot_gazebo_ros2` |
 | [Temi robot (temi.api:Temi)](playground/robots/tongji-cdi__temi/README.md) | hardware | R2 | fake | `openai4s lab add robots/tongji-cdi__temi` |
 | [Unitree GO1 Gazebo simulation](playground/robots/atharva-05__unitree_ros2_sim/README.md) | simulated | R2 | fake | `openai4s lab add robots/atharva-05__unitree_ros2_sim` |
 | [Unitree Go2 (Go2Py GO2Real)](playground/robots/machines-in-motion__go2py/README.md) | hardware | R2 | fake | `openai4s lab add robots/machines-in-motion__go2py` |

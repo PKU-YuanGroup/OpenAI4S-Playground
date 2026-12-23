@@ -2,7 +2,7 @@
 
 `robots/novog93__sjtu_drone` · Simulation · UAVs · simulation · risk R2 · licence GPL-3.0
 
-sjtu_drone Gazebo quadrotor simulation, adapted from novog93/sjtu_drone. It reads `read_last_cmd_vel`, `read_state`, `read_pose` and `read_mode`; runs `takeoff`, `land`, `reset`, `publish_cmd_vel` and 3 more. `takeoff`: publish one std_msgs/Empty on /simple_drone/takeoff. The callback only moves the state machine from LANDED_MODEL to TAKINGOFF_MODEL; the receipt proves the publication, not that the simulated drone left the ground. A simulator: the market serves it with a stand-in that needs no simulator install.
+sjtu_drone Gazebo quadrotor simulation, adapted from novog93/sjtu_drone. It reads `read_state` and `read_pose`; runs `takeoff`, `land`, `reset`, `publish_cmd_vel` and 3 more. `takeoff`: publish one std_msgs/Empty on /simple_drone/takeoff. The callback only moves the state machine from LANDED_MODEL to TAKINGOFF_MODEL; the receipt proves the publication, not that the simulated drone left the ground. A simulator: the market serves it with a stand-in that needs no simulator install.
 
 ## Install in one command
 
@@ -46,7 +46,7 @@ In any MCP host (Claude Desktop, Cursor, …):
 
 ## What it exposes
 
-- **Reads:** `read_last_cmd_vel`, `read_state`, `read_pose`, `read_mode`
+- **Reads:** `read_state`, `read_pose`
 - **Sets:** —
 
 | Action | What it does |
@@ -59,13 +59,49 @@ In any MCP host (Claude Desktop, Cursor, …):
 | `set_velocity_mode` | Publish one std_msgs/Bool on /simple_drone/dronevel_mode. The callback stores the flag and publishes the resulting cmd_mode String; the receipt proves the publication only. |
 | `reset_world` | Call the /reset_world std_srvs/Empty service (gazebo_ros) that the clone's reset_sim.sh uses. It resets the simulated world, but the plugin keeps its flight state and stored cmd_vel, so a flying drone keeps flying; it is not a stop. |
 
-## The real simulator
+## Run it on the real simulator
 
-No simulator record yet: the commands above serve a pure-Python stand-in with the same interface. The upstream simulator has not been run through OpenMHS for this package.
+The package's gate also passed on its real upstream simulator (record of 2026-12-01: linux/amd64, Python 3.10). Build that environment once; a container runtime (docker or podman) is needed. The upstream's packages are downloaded during the build and run only inside the container, which has no network while it serves:
+
+```bash
+git submodule update --init mhs
+python3 mhs/tools/fetch_clone.py mhs/MHS/drivers/robots/novog93__sjtu_drone        # the upstream at its pinned commit
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim build robots/novog93__sjtu_drone
+PYTHONPATH=mhs/MHS/sdk/src python3 -m mhs sim serve robots/novog93__sjtu_drone --stdio   # or --mcp
+```
+
+In the OpenAI4S Lab, after the build:
+
+```bash
+openai4s lab add robots/novog93__sjtu_drone --backend sim
+```
+
+In any MCP host:
+
+```json
+{
+  "mcpServers": {
+    "sjtu_drone-sim": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "mhs",
+        "sim",
+        "serve",
+        "robots/novog93__sjtu_drone",
+        "--mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/OpenMHS/MHS/sdk/src"
+      }
+    }
+  }
+}
+```
 
 ## Source and status
 
 - Upstream: [novog93/sjtu_drone](https://github.com/novog93/sjtu_drone) at `3f8627ebddf3` (GPL-3.0); fetch it with `python3 scripts/add_device.py robots/novog93__sjtu_drone` only if you need the native backend.
 - Driver and generated reference: [OpenMHS `MHS/drivers/robots/novog93__sjtu_drone`](https://github.com/PKU-YuanGroup/OpenMHS/tree/main/MHS/drivers/robots/novog93__sjtu_drone) · [REFERENCE.md](https://github.com/PKU-YuanGroup/OpenMHS/blob/main/MHS/drivers/robots/novog93__sjtu_drone/REFERENCE.md)
 - Website: https://mhs.openai4s.org/market/robots/novog93__sjtu_drone/
-- Validation: contract checked on the fake backend. That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
+- Validation: contract checked on the fake backend and on the real upstream simulator (linux/amd64, Python 3.10, 2026-12-01). That is not a hardware qualification; driving hardware is an explicit operator decision, and a software stop never replaces a hardware e-stop.
